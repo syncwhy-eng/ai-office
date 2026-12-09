@@ -71,7 +71,7 @@
   .btn-refresh:hover{background:rgba(126,231,135,.19);border-color:rgba(126,231,135,.52)}
   .btn-refresh:active{transform:scale(.96)}
   .btn-refresh:focus-visible{outline:2px solid rgba(126,231,135,.75);outline-offset:2px}
-  .btn-refresh .ico{display:inline-block;font-size:15px;line-height:1;transition:transform .35s ease}
+  .btn-refresh .ico{display:block;width:16px;height:16px;flex:none;transform-origin:50% 50%;transition:transform .35s ease}
   .btn-refresh[aria-busy="true"]{opacity:.85;cursor:progress}
   .btn-refresh[aria-busy="true"] .ico{animation:spin 1s linear infinite}
   @keyframes spin{to{transform:rotate(360deg)}}
@@ -278,7 +278,7 @@
     <div class="top-actions">
       <div class="date">최종 갱신 2026-12-09</div>
       <button type="button" class="btn-refresh" id="refreshBtn" aria-label="최신 상태로 새로고침" title="캐시를 건너뛰고 최신 화면을 불러옵니다">
-        <span class="ico" aria-hidden="true">🔄</span><span>새로고침</span>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 12a8.5 8.5 0 1 1-2.9-6.35"/><path d="M20.5 3.6V9h-5.4"/></svg><span>새로고침</span>
       </button>
     </div>
   </header>
