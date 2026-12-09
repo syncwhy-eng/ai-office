@@ -40,7 +40,7 @@
   .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
 
   /* header */
-  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:44px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
   .brand{display:flex;align-items:center;gap:12px}
   .logo{
     width:38px;height:38px;border-radius:12px;flex:none;
@@ -54,6 +54,44 @@
     font-size:12.5px;color:var(--muted);border:1px solid var(--line);
     padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.02);white-space:nowrap
   }
+
+  /* active work */
+  .active{
+    margin-bottom:34px;border-radius:var(--radius);overflow:hidden;
+    border:1px solid rgba(255,92,92,.32);
+    background:linear-gradient(180deg,rgba(255,92,92,.10),rgba(255,255,255,.015));
+    box-shadow:0 18px 44px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.06)
+  }
+  .active-head{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    padding:14px 20px;background:rgba(255,92,92,.07);border-bottom:1px solid rgba(255,92,92,.22)
+  }
+  .active-head .t{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+  .active-head .t .en{
+    font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#ff9a9a;
+    padding:3px 7px;border:1px solid rgba(255,120,120,.35);border-radius:5px
+  }
+  .live-dot{width:9px;height:9px;border-radius:50%;background:#ff5a5a;flex:none;animation:pulse 1.8s ease-out infinite}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(255,90,90,.55)}
+    70%{box-shadow:0 0 0 9px rgba(255,90,90,0)}
+    100%{box-shadow:0 0 0 0 rgba(255,90,90,0)}
+  }
+  .active-head .cnt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#ffb8b8}
+  .jobs{display:flex;flex-direction:column}
+  .job{display:flex;gap:13px;align-items:flex-start;padding:16px 20px;border-bottom:1px solid var(--line)}
+  .job:last-child{border-bottom:0}
+  .job .ico{font-size:18px;line-height:1.4;flex:none}
+  .job h4{margin:0 0 4px;font-size:15px;font-weight:750;letter-spacing:-.015em;line-height:1.45}
+  .job h4 .handle{color:var(--muted);font-weight:600;font-size:12.5px;letter-spacing:0}
+  .job p{margin:0;font-size:12.8px;color:#b3c1d6;line-height:1.62}
+  .job p b{color:#eaf1fb;font-weight:650}
+  .st{
+    display:inline-block;vertical-align:2px;margin-left:7px;font-size:10.5px;font-weight:800;
+    letter-spacing:.04em;padding:2px 8px;border-radius:999px;white-space:nowrap
+  }
+  .st.now{background:rgba(255,90,90,.18);color:#ffa6a6;border:1px solid rgba(255,90,90,.38)}
+  .st.wait{background:rgba(240,198,116,.14);color:var(--gold);border:1px solid rgba(240,198,116,.32)}
 
   /* hero */
   .hero{margin-bottom:34px}
@@ -191,6 +229,10 @@
     .stats{gap:16px}
     .card{padding:18px}
     .status{padding:14px 16px}
+    .active-head{padding:13px 16px}
+    .job{padding:14px 16px;gap:10px}
+    .job h4{font-size:14.5px}
+    .active-head .t{font-size:13.5px}
   }
 </style>
 </head>
@@ -207,6 +249,40 @@
     </div>
     <div class="date">최종 갱신 2026-12-09</div>
   </header>
+
+  <section class="active" aria-label="현재 진행 중인 작업">
+    <div class="active-head">
+      <div class="t"><i class="live-dot"></i>🔴 현재 진행 중인 작업 <span class="en">ACTIVE WORK</span></div>
+      <div class="cnt">진행 2 · 대기 1 · 12-09 16:14 기준</div>
+    </div>
+    <div class="jobs">
+
+      <div class="job">
+        <div class="ico">⛳️</div>
+        <div>
+          <h4>세모골 — 기존 스타일 분석 &amp; 신규 쇼츠 제작 중 <span class="st now">진행 중</span></h4>
+          <p>기존 공개 쇼츠 타깃·편집 스타일 분석 후 <b>20초 이내</b> 신규 쇼츠 제작 중 → 완성 시 오피스 이슈 발행하여 <b>인스턴트 검수 요청</b> 예정</p>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="ico">🎯</div>
+        <div>
+          <h4>디어썸 스튜디오 <span class="handle">@studio.theawesome.life</span> — 핀셋 타겟 세팅 중 <span class="st now">진행 중</span></h4>
+          <p>광고·피드 분석 완료(<b>₩271만 집행</b> / <b>링크 전환 3.7%</b> 병목 확인) → 인스타 대시보드 내 <b>서울·25~38세·신혼/아기/가족</b> 타겟 세팅 중 (대표님 소재 선택 후 <b>1일 테스트</b> 예정)</p>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="ico">📸</div>
+        <div>
+          <h4>스튜디오 유익 <span class="handle">@studioyuik</span> — DM·광고 분석 완료 <span class="st wait">대기</span></h4>
+          <p><b>30일 조회 30.9만</b> / <b>광고 $1,073</b> 분석 완료, DM 제안 보류 및 <b>타깃 기준 재정비</b> 대기</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
 
   <section class="hero">
     <span class="kicker"><i class="dot"></i>1인 미디어 오피스 · 가동 중</span>
