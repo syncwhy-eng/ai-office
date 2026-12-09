@@ -117,6 +117,7 @@
   }
   .st.now{background:rgba(255,90,90,.18);color:#ffa6a6;border:1px solid rgba(255,90,90,.38)}
   .st.wait{background:rgba(240,198,116,.14);color:var(--gold);border:1px solid rgba(240,198,116,.32)}
+  .st.done{background:rgba(126,231,135,.15);color:#9df0a6;border:1px solid rgba(126,231,135,.36)}
 
   /* hero */
   .hero{margin-bottom:34px}
@@ -186,7 +187,7 @@
   .btn.primary:hover{background:rgba(126,231,135,.22)}
 
   /* pipeline */
-  .pipe{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:44px}
+  .pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:44px}
   .step{
     background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:13px;
     padding:14px 12px;min-height:104px;display:flex;flex-direction:column;gap:6px
@@ -286,7 +287,7 @@
   <section class="active" aria-label="현재 진행 중인 작업">
     <div class="active-head">
       <div class="t"><i class="live-dot"></i>🔴 현재 진행 중인 작업 <span class="en">ACTIVE WORK</span></div>
-      <div class="cnt">진행 2 · 대기 1 · 12-09 16:14 기준</div>
+      <div class="cnt">진행 1 · 완료 1 · 대기 1 · 12-09 16:30 기준</div>
     </div>
     <div class="jobs">
 
@@ -301,8 +302,8 @@
       <div class="job">
         <div class="ico">🎯</div>
         <div>
-          <h4>디어썸 스튜디오 <span class="handle">@studio.theawesome.life</span> — 핀셋 타겟 세팅 중 <span class="st now">진행 중</span></h4>
-          <p>광고·피드 분석 완료(<b>₩271만 집행</b> / <b>링크 전환 3.7%</b> 병목 확인) → 인스타 대시보드 내 <b>서울·25~38세·신혼/아기/가족</b> 타겟 세팅 중 (대표님 소재 선택 후 <b>1일 테스트</b> 예정)</p>
+          <h4>디어썸 스튜디오 <span class="handle">@studio.theawesome.life</span> <span class="st done">타겟 저장 완료</span><span class="st wait">소재 대기</span></h4>
+          <p>저장된 타겟 <b>dearsome_서울_25-38_아기가족신혼_v1</b> 생성 완료(서울0km · 25~38세 · 예상 <b>190~220만</b>) → 대표님 <b>소재 선택 후 1일 테스트</b> 대기 (광고 게시·결제 없음)</p>
         </div>
       </div>
 
@@ -329,8 +330,8 @@
   <div class="status">
     <div>
       <div class="lbl">CURRENT STEP</div>
-      <div class="val">세모골 신규 쇼츠 제작 중 · 디어썸 타겟 세팅 병행
-        <small>완성분은 오피스 이슈로 인스턴트 검수 요청 → 수정·재제작 → 비공개 업로드</small>
+      <div class="val">세모골 신규 쇼츠 1차본 제작 중 · 디어썸 타겟 저장 완료(소재 대기)
+        <small>1차본 완성 → 오피스 이슈로 인스턴트 검토 요청 → 피드백 반영 재제작 → 비공개 업로드 → 공개 승인</small>
       </div>
     </div>
   </div>
@@ -378,15 +379,12 @@
 
   </section>
 
-  <h2 class="sec">7단계 플로우</h2>
+  <h2 class="sec">4단계 플로우</h2>
   <section class="pipe">
-    <div class="step"><div class="no">STEP 1</div><div class="nm">소재 선정</div><div class="who">기존 쇼츠 스타일 기준</div></div>
-    <div class="step"><div class="no">STEP 2</div><div class="nm">대본·스토리보드</div><div class="who">별이</div></div>
-    <div class="step now"><div class="no">STEP 3</div><div class="nm">1차 제작</div><div class="who">별이 · 제작 중</div></div>
-    <div class="step"><div class="no">STEP 4</div><div class="nm">자체 검수</div><div class="who">스토리보드 육안 확인</div></div>
-    <div class="step"><div class="no">STEP 5</div><div class="nm">검수 이슈</div><div class="who">인스턴트 검수·회신</div></div>
-    <div class="step"><div class="no">STEP 6</div><div class="nm">수정·재렌더</div><div class="who">버전 남기기</div></div>
-    <div class="step"><div class="no">STEP 7</div><div class="nm">업로드·기록</div><div class="who">비공개 → 승인 → 공개</div></div>
+    <div class="step"><div class="no">STEP 1</div><div class="nm">주제 조사</div><div class="who">인스턴트 → 오피스 이슈</div></div>
+    <div class="step now"><div class="no">STEP 2</div><div class="nm">1차본 제작</div><div class="who">별이 · 제작 중</div></div>
+    <div class="step"><div class="no">STEP 3</div><div class="nm">검토 요청</div><div class="who">이슈 · 인스턴트 피드백</div></div>
+    <div class="step"><div class="no">STEP 4</div><div class="nm">재제작·업로드</div><div class="who">별이 · 비공개 → 승인 → 공개</div></div>
   </section>
 
   <h2 class="sec">이번 주</h2>
@@ -400,7 +398,7 @@
         <li class="ok"><span class="box"></span><div>세모골 샘플 쇼츠 1편 비공개 업로드 <small>h21kJ7d9kYs · 12.92초</small></div></li>
         <li><span class="box"></span><div>샘플 공개 여부 결정 <small>공개 전환 또는 삭제 후 재제작</small></div></li>
         <li><span class="box"></span><div>'기타 알림 있음' 2건 원인 확인 <small>드라이버를 400m 치다니 · 로리맥길로이 친구의 퍼팅실력</small></div></li>
-        <li><span class="box"></span><div>세모골 새 시리즈 소재 후보 4건 뽑기</div></li>
+        <li><span class="box"></span><div>세모골 새 시리즈 주제 확인 <small>인스턴트 조사 → 오피스 이슈로 전달</small></div></li>
         <li><span class="box"></span><div>스튜디오 유익 첫 릴스 3편</div></li>
         <li><span class="box"></span><div>인스타그램(@studioyuik) 연결</div></li>
       </ul>
@@ -426,7 +424,7 @@
   <section class="docs">
     <a class="doc" href="https://github.com/syncwhy-eng/ai-office/blob/main/docs/workflows.md" target="_blank" rel="noopener">
       <b>실무 매뉴얼</b>
-      <span>채널 분리 · 1080×1920·30fps·-14 LUFS · 스토리보드 검수 · 업로드·기록 · 공식 영상 원칙</span>
+      <span>4단계 워크플로우 · 채널 분리 · 1080×1920·30fps·-14 LUFS · 스토리보드 검수 · 검토 요청·재제작·기록</span>
     </a>
     <a class="doc" href="https://github.com/syncwhy-eng/ai-office/blob/main/docs/uploaded-shorts.md" target="_blank" rel="noopener">
       <b>세모골 게시 이력</b>
