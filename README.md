@@ -14,10 +14,11 @@
 
 | 채널 | 플랫폼 | 주소 | 포맷 | 톤 |
 |---|---|---|---|---|
-| **세모골** | YouTube Shorts | [채널](https://www.youtube.com/channel/UCymocA481KXqTgV1hwWnXUA) · [스튜디오](https://studio.youtube.com/channel/UCymocA481KXqTgV1hwWnXUA) | 9:16 · 1080×1920 · 20초 이내 | 골프 명장면·스윙 클립, 굵은 흰색 자막, 출처 표기 |
+| **세모골** | YouTube Shorts | [채널](https://www.youtube.com/channel/UCymocA481KXqTgV1hwWnXUA) · [스튜디오](https://studio.youtube.com/channel/UCymocA481KXqTgV1hwWnXUA) | 9:16 · 1080×1920 · 20초 이내 | 골프 **바이럴 릴스 2차 가공**, 굵은 흰색 자막, 원작자 출처 표기 |
 | **스튜디오 유익** | Instagram | [@studioyuik](https://www.instagram.com/studioyuik) | 피드 4:5(1080×1350) · 릴스 9:16(1080×1920, 7~10초) | 하이키 화이트/그레이블루, 얇은 세리프, "나를 표현하는 한 장" |
 
 - **세모골**: 골프 쇼츠 채널. 짧은 호흡(12~18초 권장)으로 장면 하나를 임팩트 있게 보여주는 구성이 기본입니다.
+  - 2026-12-10부터 **KLPGA·국내 중계 기반 쇼츠는 중단**. 벤치마크 채널 `@골프만랩고순이` 방식대로 **같은 결의 바이럴 골프 릴스를 따와 2차 가공**합니다(4~8컷 재편집 · 슬로모 리플레이 1회 이상 · 자막 6~8개 · 원작자 출처 상시). 상세 기준은 [docs/workflows.md](docs/workflows.md) **4-0장**.
 - **스튜디오 유익**: 골프·요가·필라테스·악기·배우 프로필 촬영 스튜디오(송파 석촌동)의 피드 계정. 사진 톤은 이미 정리되어 있고, **릴스가 아직 0편**이라 이번 분기의 과제는 첫 릴스 3편입니다.
 
 채널은 **완전히 분리**해서 운영합니다. 자세한 원칙은 [docs/workflows.md](docs/workflows.md) 1장.
@@ -71,4 +72,4 @@
 
 ---
 
-최종 갱신: 2026-12-09
+최종 갱신: 2026-12-10
