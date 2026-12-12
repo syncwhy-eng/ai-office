@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-13 (자동화 편성 12-12·12-13 기록)
+최종 갱신: 2026-12-13 (12-10·12-11 백필, 12-12·12-13 자동화 편성 기록)
 
 ---
 
@@ -98,4 +98,22 @@
 | 21:00 | 힘 빼고 쳐도 7번 160m | [jVAtQ5QXb0E](https://youtube.com/shorts/jVAtQ5QXb0E) | 0:13 | 예약됨 | 없음 | @kimminjunpro `DUFyHpkEWKO` (레슨) |
 | 22:30 | 프로 아이언 스윙 순서 | [b3n6raAd8-4](https://youtube.com/shorts/b3n6raAd8-4) | 0:13 | 예약됨 | 없음 | @jinhyeok_golf `Dd7lSbQyCwt` (레슨) |
 
-> 12-11 공개분 13편(아침 3편 + 밤 10편)은 ID가 이 문서에 아직 백필되지 않았습니다. 이슈 [#15](https://github.com/syncwhy-eng/ai-office/issues/15)·[#17](https://github.com/syncwhy-eng/ai-office/issues/17) 코멘트와 `work/batch2`, `work/batch3-swing`, `work/reel` 기록으로 채웁니다.
+### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
+
+| 날짜 | 제목 | 링크 / ID | 길이 | 상태 | 원본 |
+|---|---|---|---|---|---|
+| 12-10 | 퍼트 하나에 이게 쓰여 있었다 | [jb8TS_jw9Bs](https://youtube.com/shorts/jb8TS_jw9Bs) | 0:16 | 공개 | @golfswagcrew `DSpoRaNke6g` |
+| 12-10 | 310 캐리라던 형, 결과는 323 | [cA8cYRNGTpU](https://youtube.com/shorts/cA8cYRNGTpU) | 0:17 | 공개 | @divotdudes.golf `DgfvAMtspca` |
+| 12-10 | 투어 연습장 드라이버, 1초를 늘려봤다 | [77P_2IVKS2w](https://youtube.com/shorts/77P_2IVKS2w) | 0:15 | 공개 | @ziregolf `Dgavr9Cp-MP` |
+| 12-11 | 드라이버 템포, 아이언도 똑같다 | [qZMnM1JMhp8](https://youtube.com/shorts/qZMnM1JMhp8) | 0:11 | 공개 | @chrismcclatchiegolf `DFzHFRuTE_P` |
+| 12-11 | 클럽스피드 127, 힘은 안 줬는데 | [1Bd2Im5Cz40](https://youtube.com/shorts/1Bd2Im5Cz40) | 0:13 | 공개 | @mooki.golf `DJ33KZJSLrH` |
+| 12-11 | 190 야드 vs 270, 차이는 딱 하나 | [jU4Ia_GhWtE](https://youtube.com/shorts/jU4Ia_GhWtE) | 0:13 | 공개 | @freeformgolf `Dan7bnNhww_` |
+| 12-11 | 비거리는 힘이 아니었다 | [U3O2XSZ-nP8](https://youtube.com/shorts/U3O2XSZ-nP8) | 0:10 | 공개 | @powerswing_1 `DZxRzRfohgZ` |
+| 12-11 | 슬라이스와 드로우, 손목 하나 차이 | [Rk5VS52WJus](https://youtube.com/shorts/Rk5VS52WJus) | 0:11 | 공개 | @kimminjunpro `DdWGbsAzoTu` |
+| 12-11 | 휴지 한 롤로 슬라이스가 사라졌다 | [YCeFTlakVtg](https://youtube.com/shorts/YCeFTlakVtg) | 0:13 | 공개 | @kimhyunwoopro `DGilAhlywqd` |
+| 12-11 | 휘두를 때 바람소리, 어디서 나야 할까 | [Rw_4aWjmim0](https://youtube.com/shorts/Rw_4aWjmim0) | 0:18 | 공개 | @keunhwa_857 `DZ2NkCCP9dm` |
+| 12-11 | 헤드를 던지면 비거리 +20m | [rZB1V5PLS9M](https://youtube.com/shorts/rZB1V5PLS9M) | 0:15 | 공개 | @ssopro0925 `DP_JOM4ErfK` |
+| 12-11 | 헤드커버 하나로 슬라이스가 잡힌다 | [8lmA-SOuvA0](https://youtube.com/shorts/8lmA-SOuvA0) | 0:14 | 공개 | @georgiagolfcoach `DYPzxLVtLTG` |
+| 12-11 | 슬라이스 나는 이유, 다운스윙 손 하나 | [5Fs8BWELf7o](https://youtube.com/shorts/5Fs8BWELf7o) | 0:18 | 공개 | @hyogeun_golf `DTPm4m7AcWG` |
+
+> 12-11에 "아침 3편"으로 올린 인스타 10만+ 소재는 스튜디오 목록에서 12-10 게시일 3편으로 확인됩니다. 12-11 목록은 총 10편입니다.
