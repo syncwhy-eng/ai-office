@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-09
+최종 갱신: 2026-12-13 (자동화 편성 12-12·12-13 기록)
 
 ---
 
@@ -65,3 +65,37 @@
 - 구독자 **6명**, 최근 28일 조회수 **871회** (2026-12-09 스튜디오 확인)
 - 기존 공개 쇼츠는 2025년 8~9월에 집중되어 있고, 이후 신규 업로드는 없었습니다.
 - 2026-12-10부터 새 시리즈는 **바이럴 골프 릴스 2차 가공**이 기본입니다(KLPGA·중계 클립 중단). 소재·가공 기준은 `workflows.md` 4-0 참고.
+
+---
+
+## 5. 2026-12-12 ~ 12-13 자동화 편성 기록
+
+일일 자동화(`scheduled-actions/⛳️-세모골-일일-10편-자동-제작-및-분산-업로드`)로 올린 분입니다.
+슬롯은 **KST**, 상태 표기는 2026-12-13 08:20 기준 스튜디오 실제 상태입니다.
+
+### 2026-12-12 (5편 · 21:31~21:37 공개)
+
+| 슬롯 | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|
+| 21:31 | 유현주 드라이버 스윙, 임팩트가 다르다 | [YWi4Q4PuMZA](https://youtube.com/shorts/YWi4Q4PuMZA) | 0:12 | 공개 | 없음 | @golf_room `DOPzGp4k5MD` |
+| 21:33 | 방신실 장타, 팔이 펴지면? | [6hIr1zYyN2E](https://youtube.com/shorts/6hIr1zYyN2E) | 0:09 | 공개 | 없음 | @swinglog_golf `DRwQbHqiYO5` |
+| 21:34 | 구세바 드라이버, 이 각도 실화? | [1nx9UUhP41U](https://youtube.com/shorts/1nx9UUhP41U) | 0:10 | 공개 | 없음 | @rivieramayaopen `DX4pHXugOd9` |
+| 21:36 | 12년 공백에도, 스윙은 그대로 | [xNDLWWkLTFU](https://youtube.com/shorts/xNDLWWkLTFU) | 0:10 | 공개 | 없음 | @lkd_golf `DUxq3zHDhV4` |
+| 21:37 | 키 175 프로, 스윙 라인 실화? | [o0bVYyrmETY](https://youtube.com/shorts/o0bVYyrmETY) | 0:11 | 공개 | 없음 | @golf_room `CgJhxgNABCe` |
+
+### 2026-12-13 (10편 · 09:00~22:30 예약)
+
+| 슬롯 | 제목 | 링크 / ID | 길이 | 상태(08:20) | 저작권 | 원본 |
+|---|---|---|---|---|---|---|
+| 09:00 | 힘 빼고 쳐도 멀리 가는 이유 | [_unQTDZJmdU](https://youtube.com/shorts/_unQTDZJmdU) | 0:19 | 예약됨 | 없음 | @keunhwa_857 `DPv6S3tD4Be` (레슨) |
+| 10:30 | 왼팔 펴지 마세요, 회전이 막힌다 | [-F9bPNRR3LM](https://youtube.com/shorts/-F9bPNRR3LM) | 0:20 | 예약됨 | 없음 | @yjpro_golf `DSROKlMkt5I` (레슨) |
+| 12:00 | 삼각형만 유지하면 샷이 달라진다 | [09inH82_TL0](https://youtube.com/shorts/09inH82_TL0) | 0:18 | 예약됨 | 없음 | @duk_s_golf `DYEku6Kg_Qn` (레슨) |
+| 13:30 | 찰리 헐 티샷, 이 각도 봐라 | [OBP43_Ychgk](https://youtube.com/shorts/OBP43_Ychgk) | 0:10 | 예약됨 | 없음 | @axellearn `DdG9YqaO791` (스윙) |
+| 15:00 | 유현주 아이언 샷, 릴리스가 다르다 | [xlQn8NH_ARY](https://youtube.com/shorts/xlQn8NH_ARY) | 0:10 | 예약됨 | 없음 | @_hyunju.__ `CgOELwLJnn1` (스윙) |
+| 16:30 | 구세바 연습 스윙, 이 궤도 실화? | [_DV_UZA7Qxg](https://youtube.com/shorts/_DV_UZA7Qxg) | 0:10 | 예약됨 | 없음 | @lpga_korea `DHE79aezvap` (스윙) |
+| 18:00 | 유현주 파3 티샷, 이 궤적 봐라 | [xSZSVf-Y33E](https://youtube.com/shorts/xSZSVf-Y33E) | 0:10 | 예약됨 | 없음 | @_hyunju.__ `DN7v48fk2xn` (스윙) |
+| 19:30 | 유현주 빈스윙, 이유가 있다 | [OEs-nKQkcKk](https://youtube.com/shorts/OEs-nKQkcKk) | 0:09 | 예약됨 | 없음 | @_hyunju.__ `DLy1urBpx6P` (스윙) |
+| 21:00 | 힘 빼고 쳐도 7번 160m | [jVAtQ5QXb0E](https://youtube.com/shorts/jVAtQ5QXb0E) | 0:13 | 예약됨 | 없음 | @kimminjunpro `DUFyHpkEWKO` (레슨) |
+| 22:30 | 프로 아이언 스윙 순서 | [b3n6raAd8-4](https://youtube.com/shorts/b3n6raAd8-4) | 0:13 | 예약됨 | 없음 | @jinhyeok_golf `Dd7lSbQyCwt` (레슨) |
+
+> 12-11 공개분 13편(아침 3편 + 밤 10편)은 ID가 이 문서에 아직 백필되지 않았습니다. 이슈 [#15](https://github.com/syncwhy-eng/ai-office/issues/15)·[#17](https://github.com/syncwhy-eng/ai-office/issues/17) 코멘트와 `work/batch2`, `work/batch3-swing`, `work/reel` 기록으로 채웁니다.
