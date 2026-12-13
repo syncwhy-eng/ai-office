@@ -98,6 +98,28 @@
 | 21:00 | 힘 빼고 쳐도 7번 160m | [jVAtQ5QXb0E](https://youtube.com/shorts/jVAtQ5QXb0E) | 0:13 | 예약됨 | 없음 | @kimminjunpro `DUFyHpkEWKO` (레슨) |
 | 22:30 | 프로 아이언 스윙 순서 | [b3n6raAd8-4](https://youtube.com/shorts/b3n6raAd8-4) | 0:13 | 예약됨 | 없음 | @jinhyeok_golf `Dd7lSbQyCwt` (레슨) |
 
+### 2026-12-13 22시 추가 10편 (대표님 지시 "지금 바로 10편 더" · 스윙 5 + 레슨 5)
+
+22:15 지시 → 22:33~22:55 공개. 스윙 5편은 검수 이슈 지시(22:38) 이전에 게시, 레슨 5편은 이슈 #18 검수 요청 후 게시.
+레슨 5편은 22:38 지시로 헤드라인 폰트를 190px → **135px**(화면 폭 88%)로 축소해 재렌더했습니다.
+
+| # | 구분 | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본(조회) |
+|---|---|---|---|---|---|---|---|
+| 1 | 스윙 | 브라이슨 디섐보 샷, 탄도가 다르다 | [sOIYJgDexT8](https://youtube.com/shorts/sOIYJgDexT8) | 0:11 | 공개 | 없음 | @brysondechambeau `DIJ0UMduLS3` (8.2M) |
+| 2 | 스윙 | PGA 프로 티샷, 소리부터 다르다 | [LZR_cHi1lmQ](https://youtube.com/shorts/LZR_cHi1lmQ) | 0:10 | 공개 | 없음 | @chrisgotterup `DVhWVJhEY3K` (207.7K) |
+| 3 | 스윙 | 둘이 같이 스윙하면 박자가 맞는다 | [Te_7MIsG9xw](https://youtube.com/shorts/Te_7MIsG9xw) | 0:11 | 공개 | 없음 | @jay_squizzle `Dc0svqST68k` (317.3K) |
+| 4 | 스윙 | 10% 50% 100%, 강도별 스윙 | [jsMaPnWnHIc](https://youtube.com/shorts/jsMaPnWnHIc) | 0:11 | 공개 | 없음 | @jay_squizzle `DfjKutPzd2f` (1.3M) |
+| 5 | 스윙 | 창문에 비친 스윙, 이렇게 나옵니다 | [RylW907iL7Y](https://youtube.com/shorts/RylW907iL7Y) | 0:08 | 공개 | 없음 | @countryclubhitchhiker `Dd2GavBs10z` (403.5K) |
+| 6 | 레슨 | 슬라이스가 드로우로 바뀌는 이유 | [sIF_OJTehjs](https://youtube.com/shorts/sIF_OJTehjs) | 0:17 | 공개 | 없음 | bigjohngolfs `DWmpzcLkcSc` (798.6K) |
+| 7 | 레슨 | 클럽페이스 매번 똑바로 맞추는 법 | [Rh-C48ae1os](https://youtube.com/shorts/Rh-C48ae1os) | 0:18 | 공개 | 없음 | @arttodogolf_teeup `Dbc0IXdIiWB` (419.5K) |
+| 8 | 레슨 | 2번 아이언, 이렇게 치면 된다 | [4CHZF9ptcMw](https://youtube.com/shorts/4CHZF9ptcMw) | 0:17 | 공개 | 없음 | @manorsgolf `DaZ1GAwEsRb` (409.7K) |
+| 9 | 레슨 | 30피트 퍼트, 10%가 답 | [0_-_ZKDgRZ8](https://youtube.com/shorts/0_-_ZKDgRZ8) | 0:19 | 공개 | 없음 | @cordie_golfwell `DWhipzRjLmG` (173.2K) |
+| 10 | 레슨 | 스윙 9포지션, 이렇게 된다 | [0jswKohht1I](https://youtube.com/shorts/0jswKohht1I) | 0:20 | 공개 | 없음 | @jay_squizzle `DUU_8KukVNH` (234.1K) |
+
+> 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계 DB(viralhooks.org) 값입니다.
+> 규격: 1080×1920·30fps·H.264 High·AAC 48kHz·하단 자막 0줄. 스윙은 9:16 풀화면+상단 타이틀+BGM, 레슨은 검정 400px 밴드+흰/노랑 헤드라인(135px).
+> 검수: 이슈 [#18](https://github.com/syncwhy-eng/ai-office/issues/18). 초안(구 폰트 렌더) 1건은 삭제 처리.
+
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
 | 날짜 | 제목 | 링크 / ID | 길이 | 상태 | 원본 |
