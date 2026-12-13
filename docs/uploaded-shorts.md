@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-13 (12-10·12-11 백필, 12-12·12-13 자동화 편성 기록)
+최종 갱신: 2026-12-14 (12-14 자동화 편성 10편 기록)
 
 ---
 
@@ -119,6 +119,25 @@
 > 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계 DB(viralhooks.org) 값입니다.
 > 규격: 1080×1920·30fps·H.264 High·AAC 48kHz·하단 자막 0줄. 스윙은 9:16 풀화면+상단 타이틀+BGM, 레슨은 검정 400px 밴드+흰/노랑 헤드라인(135px).
 > 검수: 이슈 [#18](https://github.com/syncwhy-eng/ai-office/issues/18). 초안(구 폰트 렌더) 1건은 삭제 처리.
+
+### 2026-12-14 (10편 · 09:00~22:30 예약)
+
+| 슬롯 | 제목 | 링크 / ID | 길이 | 상태(12-14 08:10) | 저작권 | 원본 |
+|---|---|---|---|---|---|---|
+| 09:00 | 천천히 치면 더 멀리 간다 | [kIVDGOS3whg](https://youtube.com/shorts/kIVDGOS3whg) | 0:16 | 예약됨 | 없음 | @jay_squizzle `DgoYzIcTf9s` (레슨, 115.7K) |
+| 10:30 | 같은 사람, 네 가지 스윙 | [f5hhE2o1VT8](https://youtube.com/shorts/f5hhE2o1VT8) | 0:10 | 예약됨 | 없음 | @aisensei999 `DeU2cGuglpA` (스윙, 531.8K) |
+| 12:00 | 투어 프로 티샷, 궤적이 다르다 | [-hA44IuVZJ0](https://youtube.com/shorts/-hA44IuVZJ0) | 0:08 | 예약됨 | 없음 | @pgatour `DgGS9z8DlGZ` (스윙, 2.1M) |
+| 13:30 | 스팅어, 이렇게 친다 | [qd3QWviBlx4](https://youtube.com/shorts/qd3QWviBlx4) | 0:17 | 예약됨 | 없음 | @countryclubhitchhiker `DeKDmfBsBvk` (레슨, 426.9K) |
+| 15:00 | 브라이슨 티샷, 탄도가 다르다 | [VEAnHKJkk7U](https://youtube.com/shorts/VEAnHKJkk7U) | 0:09 | 예약됨 | 없음 | @brysondechambeau `Dd_9zfzCzyI` (스윙, 4.3M) |
+| 16:30 | 턴 스트레치 그립, 이 순서다 | [xhi0Knx95DA](https://youtube.com/shorts/xhi0Knx95DA) | 0:13 | 예약됨 | 없음 | @jay_squizzle `DfRnskRzkrq` (레슨, 1.1M) |
+| 18:00 | PGA 티샷, 탄도 봐라 | [VY1UVBVpWJ0](https://youtube.com/shorts/VY1UVBVpWJ0) | 0:08 | 예약됨 | 없음 | @pgatour `Dc_tPZGDqY6` (스윙, 487.2K) |
+| 19:30 | 체크 스톱, 여기서 멈춰라 | [ZFiSHS3UXI4](https://youtube.com/shorts/ZFiSHS3UXI4) | 0:14 | 예약됨 | 없음 | @jay_squizzle `De1Pkj9SBN1` (레슨, 244.9K) |
+| 21:00 | 드라이버 스윙, 이 궤도 봐라 | [hbRHNuAJ1tw](https://youtube.com/shorts/hbRHNuAJ1tw) | 0:10 | 예약됨 | 없음 | @cornballwes `DfakzBcRDFr` (스윙, 647.5K) |
+| 22:30 | 50 70 100, 강도별 스윙 | [dn1edfun6uI](https://youtube.com/shorts/dn1edfun6uI) | 0:14 | 예약됨 | 없음 | @aisensei999 `DehWjTqROt2` (레슨, 129.1K) |
+
+> 09:00은 오전 3편 예약분이 비어 있던 자리라 레슨이 들어갔고, 10:30부터 스윙·레슨이 번갈아 배치됐습니다. 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계 DB(viralhooks.org) 값입니다.
+> 규격: 1080×1920·30fps·H.264 High·AAC 48kHz·하단 자막 0줄, −14 LUFS 내외. 레슨 헤드라인 135px 상한(화면 폭 88%).
+> 검수: 이슈 [#19](https://github.com/syncwhy-eng/ai-office/issues/19). 10편 모두 저작권 검사 "발견된 문제가 없습니다" 확인 후 예약.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
