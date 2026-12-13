@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-14 (12-14 자동화 편성 10편 기록)
+최종 갱신: 2026-12-14 (12-14 자동화 편성 10편 + 익쏘공 7편 게시 기록)
 
 ---
 
@@ -158,3 +158,32 @@
 | 12-11 | 슬라이스 나는 이유, 다운스윙 손 하나 | [5Fs8BWELf7o](https://youtube.com/shorts/5Fs8BWELf7o) | 0:18 | 공개 | @hyogeun_golf `DTPm4m7AcWG` |
 
 > 12-11에 "아침 3편"으로 올린 인스타 10만+ 소재는 스튜디오 목록에서 12-10 게시일 3편으로 확인됩니다. 12-11 목록은 총 10편입니다.
+
+---
+
+## 6. 익쏘공(@nanssogong730) 게시 이력
+
+채널: [익쏘공](https://www.youtube.com/channel/UCRJ4Sve6dUHp0DroVNN303A) (YouTube Shorts) · 채널 ID `UCRJ4Sve6dUHp0DroVNN303A`
+규격: 1080×1920 · 30fps · H.264 High · AAC 48kHz · −14 LUFS 내외 · 상단 헤드라인만, 하단 자막 0줄
+대표님 `@iksgolf` 본인 릴스 재가공분입니다. 아래 표가 익쏘공 중복 확인 기준입니다.
+
+### 2026-12-14 (7편 · 08:47~08:59 KST 공개)
+
+`handoffs/🚀-익쏘공-iksgolf-7편-공개-업로드` 작업으로 올린 7편. 전부 `공개` · 알림 `—` · 업로드 저작권 검사 "발견된 문제가 없습니다" · 아동용 아님.
+
+| # | 제목 | 링크 / ID | 길이 | 공개 상태 | 저작권 | 원본(@iksgolf) |
+|---|---|---|---|---|---|---|
+| 01 | 채 바꾸고 첫 타구는? #골프 #Shorts | [UNy6CJ90QCk](https://youtube.com/shorts/UNy6CJ90QCk) | 0:08 | 공개 | 없음 | `DYcHnbGBNYN` (2026-05-17, 채바꾸고 첫 연습) |
+| 02 | 해 질 무렵 쌔..쌩크 #골프 #Shorts | [0V7nf5WhPaM](https://youtube.com/shorts/0V7nf5WhPaM) | 0:06 | 공개 | 없음 | `DYPLfCWBHKw` (2026-05-12, 골프는 어렵네요) |
+| 03 | 코스 따라 페이드 성공? #골프 #Shorts | [ei9EU-v6IEo](https://youtube.com/shorts/ei9EU-v6IEo) | 0:12 | 공개 | 없음 | `DYHs8N-BJVb` (2026-05-09, 코스 따라 페이드) |
+| 04 | 테일러메이드 qi4d 타구음 #골프 #Shorts | [1IvHTP3mhHQ](https://youtube.com/shorts/1IvHTP3mhHQ) | 0:06 | 공개 | 없음 | `DYEyOVwBmrg` (2026-05-08, 카본페이스 드라이버 타구음) |
+| 05 | 연습하기 좋은 날, 비거리 몇 m? #골프 #Shorts | [mFF6rdlluUs](https://youtube.com/shorts/mFF6rdlluUs) | 0:13 | 공개 | 없음 | `DX7n50zzzhy` (2026-05-04, 연습하기 좋은 계절) |
+| 06 | 잘 붙였는데, 퍼트 결과는? #골프 #Shorts | [JR8X_j_sUsk](https://youtube.com/shorts/JR8X_j_sUsk) | 0:22 | 공개 | 없음 | `DX1cfDOB4hN` (2026-05-02, 파4 잘붙여도 잘못넣으면) |
+| 07 | 매일 연습하면 비거리 늘까? #골프 #Shorts | [0MOWAwQg2CE](https://youtube.com/shorts/0MOWAwQg2CE) | 0:10 | 공개 | 없음 | `DXus_z6E5OR` (2026-04-29, 연습은 역시 인도어) |
+
+> 스튜디오 게시일 열은 12-13으로 표시되지만(스튜디오 브라우저 시간대가 미국 동부), 실제 공개 시각은 **2026-12-14 08:47~08:59 KST**입니다.
+> 오디오는 원음 유지(본인 촬영분). 제목·설명은 클립보드 붙여넣기 후 문자 단위 재대조 완료.
+
+### 이전 게시분 (2026-12-09 ~ 12-12)
+
+익쏘공은 12-09 밤 2편으로 시작해 12-12까지 9편이 공개되어 있습니다(유프로치 v3 `RmcdkgNaoYk`·재업로드 3편 `H82aWxaS_VY`·`2GCcU-0OMzc`·`5YgNPFcN7eE`·3m 벙커 `7ShOGvmykoA`·숏게임 `wo55SoriKM8`·퍼팅 `pCUrFnSVyZk`·야간 라운드 `gT-guxQolxY` 등). 경위는 `memory/topics/ikssogong/TOPIC.md` 참고.
