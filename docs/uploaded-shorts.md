@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-14 (12-14 자동화 편성 10편 + 익쏘공 7편 + 익쏘공 첨부 5편 + 익쏘공 DDMK 1편 + @skratch 테스트 3편 게시 기록 + 익쏘공 1편 무편집 전체본 교체)
+최종 갱신: 2026-12-15 (12-15 자동화 편성 10편 예약 기록)
 
 ---
 
@@ -138,6 +138,26 @@
 > 09:00은 오전 3편 예약분이 비어 있던 자리라 레슨이 들어갔고, 10:30부터 스윙·레슨이 번갈아 배치됐습니다. 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계 DB(viralhooks.org) 값입니다.
 > 규격: 1080×1920·30fps·H.264 High·AAC 48kHz·하단 자막 0줄, −14 LUFS 내외. 레슨 헤드라인 135px 상한(화면 폭 88%).
 > 검수: 이슈 [#19](https://github.com/syncwhy-eng/ai-office/issues/19). 10편 모두 저작권 검사 "발견된 문제가 없습니다" 확인 후 예약.
+
+### 2026-12-15 (10편 · 09:00~22:30 예약)
+
+| 슬롯 | 제목 | 링크 / ID | 길이 | 상태(12-15 08:28) | 저작권 | 원본 |
+|---|---|---|---|---|---|---|
+| 09:00 | 실루엣만 봐도 아는 스윙 | [ZpQ5eDIiMBA](https://youtube.com/shorts/ZpQ5eDIiMBA) | 0:10 | 예약됨 | 없음 | @pgatour `Dayg20QBRL1` (스윙, 2.6M) |
+| 10:30 | 테이크어웨이, 오른손바닥이 답 | [nKVYV4pPxQQ](https://youtube.com/shorts/nKVYV4pPxQQ) | 0:13 | 예약됨 | 없음 | @keunhwa_857 `DfE9jM8PmMo` (레슨, 210K) |
+| 12:00 | 스카티 셰플러, 이 칩샷 봐라 | [rbOohrtpEnQ](https://youtube.com/shorts/rbOohrtpEnQ) | 0:10 | 예약됨 | 없음 | @pgatour `DYhgJoxuEum` (스윙, 4.5M) |
+| 13:30 | 아크 키우는 드릴 하나 | [Y_VDEUWzOJQ](https://youtube.com/shorts/Y_VDEUWzOJQ) | 0:14 | 예약됨 | 없음 | @keunhwa_857 `DfcJYZAvYMA` (레슨, 49.9K) |
+| 15:00 | 해질녘 스윙, 각도마다 다르다 | [tvXpY47dMqo](https://youtube.com/shorts/tvXpY47dMqo) | 0:10 | 예약됨 | 없음 | @jaquanware `DagF0xBRoGa` (스윙, 322K) |
+| 16:30 | 백스윙 꼬임, 밴드로 잡아라 | [bNtVUM69ePA](https://youtube.com/shorts/bNtVUM69ePA) | 0:15 | 예약됨 | 없음 | @keunhwa_857 `DgPoSe-v_9U` (레슨, 45.8K) |
+| 18:00 | 노을 아래 스윙, 궤도가 다르다 | [JEoABfFANmg](https://youtube.com/shorts/JEoABfFANmg) | 0:10 | 예약됨 | 없음 | @jaquanware `DZLixlux5KF` (스윙, 190.6K) |
+| 19:30 | 퍼팅 손목, 이렇게 줄여라 | [ZJhKOJIV0G4](https://youtube.com/shorts/ZJhKOJIV0G4) | 0:14 | 예약됨 | 없음 | @keunhwa_857 `DgzrKy8ysEE` (레슨, 45.9K) |
+| 21:00 | 같은 스윙, 다른 각도 | [hxuRUhCxZPs](https://youtube.com/shorts/hxuRUhCxZPs) | 0:10 | 예약됨 | 없음 | @jaquanware `DZ2oiTMxuyU` (스윙, 158.8K) |
+| 22:30 | 왼다리 벽, 헤드가 던져진다 | [hJaZrpgIEqQ](https://youtube.com/shorts/hJaZrpgIEqQ) | 0:18 | 예약됨 | 없음 | @keunhwa_857 `DgfEzKBpyjh` (레슨, 46.4K) |
+
+> 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계 DB(viralhooks.org / picmany.com) 값입니다. @keunhwa_857은 45K~50K대가 최근 상위권입니다.
+> @skratch는 이번에도 최우선으로 확인했지만, 공개 집계가 최근 12개만 보여주고 남은 신규 3편은 방송 화면에 영어 자막·TARGET 그래픽이 박혀 상단 타이틀 규격과 겹쳐 사용하지 못했습니다(제작 폴더 `work/semogol-daily-1215/`). 스윙은 @pgatour 2편 + @jaquanware 3편으로 대체했습니다.
+> 규격: 1080×1920·30fps·H.264 High·`-crf 15 -preset slow`·lanczos·AAC 48kHz·−14 LUFS 내외·하단 자막 0줄. 레슨 헤드라인 135px 상한(폭 88%).
+> 검수: 이슈 [#20](https://github.com/syncwhy-eng/ai-office/issues/20). 10편 모두 저작권 검사 "발견된 문제가 없습니다" 확인 후 예약.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
