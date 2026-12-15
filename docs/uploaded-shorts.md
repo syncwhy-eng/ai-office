@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-15 (12-15 자동화 편성 10편 예약 기록)
+최종 갱신: 2026-12-16 (12-16 자동화 편성 10편 예약 기록)
 
 ---
 
@@ -158,6 +158,27 @@
 > @skratch는 이번에도 최우선으로 확인했지만, 공개 집계가 최근 12개만 보여주고 남은 신규 3편은 방송 화면에 영어 자막·TARGET 그래픽이 박혀 상단 타이틀 규격과 겹쳐 사용하지 못했습니다(제작 폴더 `work/semogol-daily-1215/`). 스윙은 @pgatour 2편 + @jaquanware 3편으로 대체했습니다.
 > 규격: 1080×1920·30fps·H.264 High·`-crf 15 -preset slow`·lanczos·AAC 48kHz·−14 LUFS 내외·하단 자막 0줄. 레슨 헤드라인 135px 상한(폭 88%).
 > 검수: 이슈 [#20](https://github.com/syncwhy-eng/ai-office/issues/20). 10편 모두 저작권 검사 "발견된 문제가 없습니다" 확인 후 예약.
+
+### 2026-12-16 (10편 · 09:00~22:30 예약)
+
+| 슬롯 | 제목 | 링크 / ID | 길이 | 상태(12-16 08:18) | 저작권 | 원본 |
+|---|---|---|---|---|---|---|
+| 09:00 | 해 질 무렵 스카티 스윙, 실루엣이 다르다 | [-Aus7dPqc2w](https://youtube.com/shorts/-Aus7dPqc2w) | 0:09 | 예약됨 | 없음 | @lkd_golf `DgqyCXYO_eF` (스윙, 112.4K) |
+| 10:30 | 그립 하나로 훅과 슬라이스가 갈린다 | [Qia_0r4a6vA](https://youtube.com/shorts/Qia_0r4a6vA) | 0:09 | 예약됨 | 없음 | @kimminjunpro `Dgup00mzYnd` (레슨, 302.2K) |
+| 12:00 | 폭풍 전 백나인, 티샷은 똑바로 | [W1V7U-qNAmo](https://youtube.com/shorts/W1V7U-qNAmo) | 0:11 | 예약됨 | 없음 | @taylormadegolf `DgeSqdOuad5` (스윙, 490.5K) |
+| 13:30 | 집에서 10초, 엎어치기 바로 체크 | [y1sqdI5WIzU](https://youtube.com/shorts/y1sqdI5WIzU) | 0:11 | 예약됨 | 없음 | @kimminjunpro `Dg7cRkxzPw-` (레슨, 860K) |
+| 15:00 | 노을 진 연습장, 이 스윙 소리 들어봐 | [6CVxdTZ1oFg](https://youtube.com/shorts/6CVxdTZ1oFg) | 0:10 | 예약됨 | 없음 | @taylormadegolf `DgdJAy6JhOM` (스윙, 321.9K) |
+| 16:30 | 초보와 프로, 하체가 다르다 | [P325JwjZZgA](https://youtube.com/shorts/P325JwjZZgA) | 0:12 | 예약됨 | 없음 | @kimminjunpro `Dgrwzw2xkBA` (레슨, 362.4K) |
+| 18:00 | 선인장에 박힌 공, 그걸 쳐낸다 | [pdrJgP6uD4k](https://youtube.com/shorts/pdrJgP6uD4k) | 0:08 | 예약됨 | 없음 | @pgatour `DehxI4LiZnr` (스윙, 14.6M) |
+| 19:30 | 백스윙에서 축이 무너지면 생기는 일 | [iTK7HpEKqmo](https://youtube.com/shorts/iTK7HpEKqmo) | 0:10 | 예약됨 | 없음 | @yjpro_golf `DfgXt3ztJcS` (레슨, 149.4K) |
+| 21:00 | 클럽마다 거리가 다르다, 브라이슨 스톡 샷 | [NApMxjZelm0](https://youtube.com/shorts/NApMxjZelm0) | 0:09 | 예약됨 | 없음 | @brysondechambeau `DgajPrTo6BN` (스윙, 737K) |
+| 22:30 | 30 50 100, 스윙 세 가지만 알면 | [T0w3mbSOCnc](https://youtube.com/shorts/T0w3mbSOCnc) | 0:11 | 예약됨 | 없음 | @jay_squizzle `Dg60wZwzVWG` (레슨, 260K) |
+
+> 조회수는 인스타 로그아웃 상태에서 노출되지 않아 공개 집계(picmany.com 프로필별 최근 릴스 재생수) 값입니다. viralhooks.org 골프 DB(720건)는 전수 소진되어 이번 편은 picmany로 프로필을 직접 훑었습니다.
+> 규격: 1080×1920·30fps·H.264 High·`-crf 15 -preset slow`·lanczos·AAC 48kHz·−14 LUFS 내외·하단 자막 0줄. 레슨 헤드라인 135px 상한(폭 88%).
+> 21:00편은 crf15 마스터(30.5MB)가 업로드 도구 용량 한도를 넘어 같은 필터·음량 처리로 **crf만 18**로 바꾼 24.0MB본을 올렸습니다.
+> 18:00편(@pgatour)은 원본에 박힌 "GOLF IS A CONTACT SPORT" 스티커를 하단 박스 블러로 가렸습니다(설명란에 출처 표기).
+> 검수: 이슈 [#21](https://github.com/syncwhy-eng/ai-office/issues/21). 10편 모두 저작권 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다" 확인 후 예약, 목록 `알림` 열 10편 전부 `—`.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
