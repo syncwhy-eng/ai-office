@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-17 (세모골 12-17분 9편 예약·1편 공개, 익쏘공 2·3·4·9번 1샷 공개)
+최종 갱신: 2026-12-17 (세모골 12-17분 9편·타이거 우즈·토미 플릿우드 9편 예약, 익쏘공 2·3·4·9번 1샷 공개)
 
 ---
 
@@ -203,6 +203,28 @@
 > **인코딩·헤드라인 규격 변경(2026-12-17 지시)**: 스윙 5편 헤드라인을 나눔명조 EB(익쏘공과 동일 폰트) **112px 상한·화면 폭 78%**로 통일. 1번은 `김주영 프로`(흰)/`아이언 스윙`(노랑), 3번은 `찰리우즈 홀인원`(흰)/`우즈가 지켜보는데서`(노랑)로 재렌더.
 > 12-17 스윙 소재는 대표님 지시(「타이거 우즈 5 + 토미 플릿우드 5」)로 교체 예정이었으나 이날 편성분은 기존 소재로 마무리. 교체분은 다음 날 이후 적용.
 > 제작 폴더: `work/semogol-daily-1217/` (빌더 `build_swing.py`·`build_lesson.py`, 검사 시트 `downloads/semogol-d1217-thumbnail-review.png`).
+
+### 2026-12-17 밤 타이거 우즈·토미 플릿우드 9편 (21:30~03:30, 45분 간격 예약)
+
+`handoffs/🐯-세모골-타이거-플릿우드-9편-예약-업로드` 작업으로 예약한 분입니다. 제작은 `handoffs/🐯-세모골-타이거우즈-5-토미플릿우드-5-제작`(업로드 없이 썸네일 검사까지만)에서 끝난 10편 중, 대표님이 제외한 **7번(`tommy-course`, 삭제)** 을 뺀 9편입니다. 제목은 확정 헤드라인 문구를 그대로 이었고, 설명란은 초 단위 편집 설명 없이 원본 출처 + 해시태그만 넣었습니다.
+
+| 슬롯 (KST) | 제목 | 링크 / ID | 길이 | 상태(12-17 21:20) | 저작권 | 원본(IG 코드·계정) |
+|---|---|---|---|---|---|---|
+| 12-17 21:30 | 타이거 우즈 울트라 슬로모션 | [1MXbH0hRnUg](https://youtube.com/shorts/1MXbH0hRnUg) | 0:12 | 예약됨 | 없음 | `DfdilWgxurq` @johnparkerbach |
+| 12-17 22:15 | 돌아온 타이거, 드라이버 그대로다 | [Vsleex48-Wo](https://youtube.com/shorts/Vsleex48-Wo) | 0:09 | 예약됨 | 없음 | `DdUn9pjSjo9` @nickkumpisgolf |
+| 12-17 23:00 | 타이거 우즈 레인지 스윙 실황 | [C9rVKfmlzgs](https://youtube.com/shorts/C9rVKfmlzgs) | 0:09 | 예약됨 | 없음 | `DdTzrnkhow1` @tgrliveevents |
+| 12-17 23:45 | 페블비치 클리닉, 타이거 스윙 봤다 | [YGy1ajPkQLc](https://youtube.com/shorts/YGy1ajPkQLc) | 0:09 | 예약됨 | 없음 | `DecsQF-y35h` @tgrliveevents |
+| 12-18 00:30 | 타이거 우즈 복귀 스윙 공개 | [VmjctzUTetE](https://youtube.com/shorts/VmjctzUTetE) | 0:08 | 예약됨 | 없음 | `DecceJYD6zW` @tgrliveevents |
+| 12-18 01:15 | 트리 사이 탈출샷, 토미 플릿우드 | [TIx5LZLRAyg](https://youtube.com/shorts/TIx5LZLRAyg) | 0:09 | 예약됨 | 없음 | `DXwYKrCq5Ue` @officialtommyfleetwood |
+| 12-18 02:00 | 토미 플릿우드 페블비치 티샷 실화? | [atKJRNmirPY](https://youtube.com/shorts/atKJRNmirPY) | 0:10 | 예약됨 | 없음 | `DUqXaczinkj` @officialtommyfleetwood |
+| 12-18 02:45 | 토미 플릿우드 두바이 스윙 몰아보기 | [I0Z7FN_-WVI](https://youtube.com/shorts/I0Z7FN_-WVI) | 0:12 | 예약됨 | 없음 | `DTxnvqsEtcY` @officialtommyfleetwood |
+| 12-18 03:30 | 페어웨이 슬램덩크, 토미 플릿우드 | [u6AzrWf2kpE](https://youtube.com/shorts/u6AzrWf2kpE) | 0:12 | 예약됨 | 없음 | `DVE2q_Bjl3T` @pgatour |
+
+> 규격: 1080×1920 · 30fps · H.264 High · `-crf 15 -preset slow` · lanczos+unsharp · AAC 192k 48kHz · −14 LUFS 내외 · 하단 자막 0줄 · 상단 타이틀 나눔명조 ExtraBold 104~112px(폭 78%) 흰 1줄 + 노랑(#FFE600) 2줄 · `work/swingcut/bgm-semogol-swing.mp3` BGM 믹싱. 파일 6.3~18.1MB.
+> 저작권: 9편 모두 업로드 창의 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 예약 저장, Shorts 목록 `알림` 열 9편 전부 `—`. 아동용 아님.
+> 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 7:30 · 8:15 · 9:00 · 9:45 · 10:30 · 11:15 · 12:00 · 12:45 · 13:30 → KST 21:30 · 22:15 · 23:00 · 23:45 · 00:30 · 01:15 · 02:00 · 02:45 · 03:30 과 1:1 일치.
+> 제목·설명: `navigator.clipboard.writeText` → `Control+A` → `Control+V`로 붙여넣고 Shorts 목록에서 전문 재대조(9/9 일치, 오타·음절 누락 없음). 원문은 `work/semogol-daily-1217-swings/upload_texts.md`.
+> 일일 업로드 한도 경고는 9편 전부에서 뜨지 않았습니다. 7번 `tommy-course`는 파일·프리뷰까지 삭제된 상태로 올리지 않았습니다.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
