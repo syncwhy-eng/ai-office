@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-17 (세모골 12-17분 9편·타이거 우즈·토미 플릿우드 9편 예약, 익쏘공 2·3·4·9번 1샷 공개)
+최종 갱신: 2026-12-18 (세모골 12-18 20편 예약 업로드)
 
 ---
 
@@ -225,6 +225,39 @@
 > 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 7:30 · 8:15 · 9:00 · 9:45 · 10:30 · 11:15 · 12:00 · 12:45 · 13:30 → KST 21:30 · 22:15 · 23:00 · 23:45 · 00:30 · 01:15 · 02:00 · 02:45 · 03:30 과 1:1 일치.
 > 제목·설명: `navigator.clipboard.writeText` → `Control+A` → `Control+V`로 붙여넣고 Shorts 목록에서 전문 재대조(9/9 일치, 오타·음절 누락 없음). 원문은 `work/semogol-daily-1217-swings/upload_texts.md`.
 > 일일 업로드 한도 경고는 9편 전부에서 뜨지 않았습니다. 7번 `tommy-course`는 파일·프리뷰까지 삭제된 상태로 올리지 않았습니다.
+
+### 2026-12-18 20편 (12:00~02:15 KST, 45분 간격 예약)
+
+`handoffs/🚀-세모골-12-18-20편-예약-업로드` 작업. 대표님 승인("올려") 후 `work/semogol-d1218/upload_texts.md`의 01~20번을 그대로 사용해 예약했다. 스윙 10(타이거 우즈 5 + 토미 플릿우드 5) + 레슨 10. 08번은 헤드라인 수정 재렌더본, 15·16번은 `@golf_room` 여자 스윙 교체분(@leesujin_3·@yang_coach_go). 강유정 프로(@yjpro_golf) 기존 15·16번은 제외분으로 올리지 않았다.
+
+| # | 슬롯 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 12-18 12:00 | 타이거 우즈, 탄도가 다르다 | [cbsNsTma9FU](https://youtube.com/shorts/cbsNsTma9FU) | 0:12 | 예약됨 | 없음 | @taylormadegolf `DgauxpGv_-J` |
+| 02 | 12-18 12:45 | 타이거 우즈, 레인지 밀착 스윙 | [eKJ9zYT72m4](https://youtube.com/shorts/eKJ9zYT72m4) | 0:13 | 예약됨 | 없음 | @sundayred `DbYSDNmgBmf` |
+| 03 | 12-18 13:30 | 타이거 우즈, 바뀐 스윙 생각 | [FBrL1YM7U2Y](https://youtube.com/shorts/FBrL1YM7U2Y) | 0:11 | 예약됨 | 없음 | @sundayred `DdMdtcUEl4B` |
+| 04 | 12-18 14:15 | 타이거 우즈, 촬영장 비하인드 | [KI7q_kRY3jI](https://youtube.com/shorts/KI7q_kRY3jI) | 0:12 | 예약됨 | 없음 | @bridgestonegolf `DgXr85RtEhs` |
+| 05 | 12-18 15:00 | 타이거 우즈, 셋업 루틴 | [HFQ3NB-b5jI](https://youtube.com/shorts/HFQ3NB-b5jI) | 0:11 | 예약됨 | 없음 | @chrismcclatchiegolf `Dg8jrNduo39` |
+| 06 | 12-18 15:45 | 토미 플릿우드, 아부다비에서 친구와 | [sJUAqTmF9jQ](https://youtube.com/shorts/sJUAqTmF9jQ) | 0:08 | 예약됨 | 없음 | @dpworldtour · @officialtommyfleetwood `DfUaCPRzZig` |
+| 07 | 12-18 16:30 | 토미 플릿우드, 아들과 홀인원 | [R-PpeITzJvA](https://youtube.com/shorts/R-PpeITzJvA) | 0:13 | 예약됨 | 없음 | @themasters `DW4edGMApIF` |
+| 08 | 12-18 17:15 | 토미 플릿우드, 퍼팅 | [jPKXALMsO34](https://youtube.com/shorts/jPKXALMsO34) | 0:14 | 예약됨 | 없음 | @officialtommyfleetwood `DYUYOqIqEW_` |
+| 09 | 12-18 18:00 | 토미 플릿우드, 왼손으로 치면? | [ttSJ5BHMT1k](https://youtube.com/shorts/ttSJ5BHMT1k) | 0:14 | 예약됨 | 없음 | @taylormadegolf `DSfirUKj_Kb` |
+| 10 | 12-18 18:45 | 토미 플릿우드, 초슬로모션 | [mPDlVwtXPuU](https://youtube.com/shorts/mPDlVwtXPuU) | 0:12 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @dpworldtour `DT0Nz4bCHY9` |
+| 11 | 12-18 19:30 | 슬라이스 원인, 겨드랑이에 수건 | [TludyWa0vWE](https://youtube.com/shorts/TludyWa0vWE) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DZAKW9zzWxE` |
+| 12 | 12-18 20:15 | 드라이버와 아이언, 느낌이 다르다 | [fnxZR3nOAAY](https://youtube.com/shorts/fnxZR3nOAAY) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DhAtZ0wxJVg` |
+| 13 | 12-18 21:00 | 드라이버 헤드, 어디에 두나 | [kd2tZZjZ3y4](https://youtube.com/shorts/kd2tZZjZ3y4) | 0:10 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @ssopro0925 `DQT06COEt8s` |
+| 14 | 12-18 21:45 | 7번 아이언, 120m vs 160m | [iyEw7uyoMAA](https://youtube.com/shorts/iyEw7uyoMAA) | 0:11 | 예약됨 | 없음 | @jinhyeok_golf `Dgqrj10yNlW` |
+| 15 | 12-18 22:30 | 이수진 프로, 스윙 궤도 | [cI02ShJEU-w](https://youtube.com/shorts/cI02ShJEU-w) | 0:08 | 예약됨 | 없음 | @leesujin_3 (via @golf_room `Dg6ECyNCcny`) |
+| 16 | 12-18 23:15 | 양혜진 프로, 완벽한 타원궤도 | [0ATwiKAzHeU](https://youtube.com/shorts/0ATwiKAzHeU) | 0:08 | 예약됨 | 없음 | @yang_coach_go (via @golf_room `Dg7RAg2k8gX`) |
+| 17 | 12-19 00:00 | 롱아이언, 거리 안 나가는 이유 | [y9Fis7E0XTk](https://youtube.com/shorts/y9Fis7E0XTk) | 0:11 | 예약됨 | 없음 | @jinhyeok_golf `DgyZHS9SKJZ` |
+| 18 | 12-19 00:45 | 드라이버 슬라이스, 페이스부터 잡아라 | [Hof36anD24M](https://youtube.com/shorts/Hof36anD24M) | 0:12 | 예약됨 | 없음 | @ssopro0925 `DghlF57SLqX` |
+| 19 | 12-19 01:30 | 임팩트 순간, 생각보다 단순하다 | [WafEE7r4tdE](https://youtube.com/shorts/WafEE7r4tdE) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DZPlE5YTwmQ` |
+| 20 | 12-19 02:15 | 경사지 정렬, 발이 아니라 무릎 | [lXQaLEWycTU](https://youtube.com/shorts/lXQaLEWycTU) | 0:11 | 예약됨 | 없음 | @keunhwa_857 `Dety_qHpxE2` |
+
+> 저작권: 18편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다" · Shorts 목록 `알림` 열 `—`. **10번·13번은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 스튜디오 초기 검토 기준 둘 다 "도달범위 영향 없음 · 채널에 미치는 영향 없음"(10번: `DREAMS COME TRUE` / `excape.` · 13번: `Come Check This (Extended Mix)` / `FETISH`). 예약은 그대로 진행.
+> 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-17 22:00·22:45·23:30 → 12-18 00:15·01:00·01:45·02:30·03:15·04:00·04:45·05:30·06:15·07:00·07:45·08:30·09:15 → 12-18 10:00·10:45·11:30·12:15 → KST 12-18 12:00·12:45·13:30·14:15·15:00·15:45·16:30·17:15·18:00·18:45·19:30·20:15·21:00·21:45·22:30·23:15·(12-19)00:00·00:45·01:30·02:15 과 1:1 일치. 17~20번은 날짜도 `2026. 12. 19.`로 지정.
+> 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(20/20 일치). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-d1218/upload_texts.md`.
+> 7번은 목록에 "동영상 처리가 예상보다 오래 걸리고 있습니다" 문구가 떴지만 `예약됨`·알림 `—` 상태였습니다.
+> 일일 업로드 한도 경고는 20편 전부에서 한 번도 뜨지 않았습니다.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
