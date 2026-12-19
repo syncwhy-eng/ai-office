@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-18 (세모골 12-18 20편 예약 업로드, 익쏘공 5·8번 3안 공개)
+최종 갱신: 2026-12-19 (세모골 12-19 19편 예약 업로드, 10번 제외)
 
 ---
 
@@ -258,6 +258,39 @@
 > 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(20/20 일치). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-d1218/upload_texts.md`.
 > 7번은 목록에 "동영상 처리가 예상보다 오래 걸리고 있습니다" 문구가 떴지만 `예약됨`·알림 `—` 상태였습니다.
 > 일일 업로드 한도 경고는 20편 전부에서 한 번도 뜨지 않았습니다.
+
+### 2026-12-19 19편 (10:30~12-20 00:00 KST, 45분 간격 예약)
+
+`handoffs/🚀-세모골-12-19-19편-예약-업로드` 작업. 대표님 썸네일 검사 후 **"10번빼고 업로드"** 지시로 `work/semogol-d1219/upload_texts.md`의 01~09·11~20번 **19편**을 그대로 예약했다. 스윙 9편(01~09) + 레슨 10편(11~20). **10번(토미 플릿우드 그린 위 루틴, `DYSdYIAOVAf`)은 지시대로 올리지 않았다.**
+
+| # | 슬롯 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 12-19 10:30 | 김형준 프로, 페이드 구질 | [OHD4uwg77kI](https://youtube.com/shorts/OHD4uwg77kI) | 0:11 | 예약됨 | 없음 | @jjxnbro_ (via @golf_room) `Dg7e1ZUI9-L` |
+| 02 | 12-19 11:15 | 정지효 프로, 피니시까지 깔끔 | [KCh4LvChw_M](https://youtube.com/shorts/KCh4LvChw_M) | 0:14 | 예약됨 | 없음 | @wwjdwy (via @golf_room) `Dg6z-0JmZ9C` |
+| 03 | 12-19 12:00 | 추예린 프로, 드라이버 파워 | [jdO8TrKbe7w](https://youtube.com/shorts/jdO8TrKbe7w) | 0:08 | 예약됨 | 없음 | @yerinnn_15 (via @golf_room) `Dg933Rwo-hH` |
+| 04 | 12-19 12:45 | 김진경 프로, 직진 탄도 | [6PD4PvFkzOk](https://youtube.com/shorts/6PD4PvFkzOk) | 0:09 | 예약됨 | 없음 | @jkrickyk (via @golf_room) `Dg61UbLGaTM` |
+| 05 | 12-19 13:30 | 이유진 프로, 부드러운 스윙 | [uS2C41QQvxA](https://youtube.com/shorts/uS2C41QQvxA) | 0:16 | 예약됨 | 없음 | @progolf._.eugene (via @golf_room) `Dg99SqVI4XJ` |
+| 06 | 12-19 14:15 | 365야드, 티샷 미사일 | [hOxiTKeEd2I](https://youtube.com/shorts/hOxiTKeEd2I) | 0:10 | 예약됨 | 없음 | @pgatour `Dg5g6Bkuubf` |
+| 07 | 12-19 15:00 | 스코티 셰플러, 발이 먼저 움직인다 | [mykq7UDVSQQ](https://youtube.com/shorts/mykq7UDVSQQ) | 0:13 | 예약됨 | 없음 | @pgatour `DhBa9z9jdhN` |
+| 08 | 12-19 15:45 | 빨간 셔츠, 아우라가 다르다 | [r7-uoFBNaUM](https://youtube.com/shorts/r7-uoFBNaUM) | 0:11 | 예약됨 | 없음 | @purego1f (via @golf_room) `Dg7jls7oy5x` |
+| 09 | 12-19 16:30 | 프로들의 스윙, 궤적이 다르다 | [xj4J8QG91WA](https://youtube.com/shorts/xj4J8QG91WA) | 0:10 | 예약됨 | 없음 | @taylormadegolf `Dejv_Y5tgiF` |
+| 11 | 12-19 17:15 | 비기너와 프로, 여기서 갈린다 | [HA-Nbj-yXYg](https://youtube.com/shorts/HA-Nbj-yXYg) | 0:12 | 예약됨 | 없음 | @kimminjunpro `DXOxjqaEZHM` |
+| 12 | 12-19 18:00 | 왼손 그립, 비틀면 훅 간다 | [dXU_pXnTWeQ](https://youtube.com/shorts/dXU_pXnTWeQ) | 0:15 | 예약됨 | 없음 | @kimminjunpro `DgxRv_yxLoz` |
+| 13 | 12-19 18:45 | 힘만 주면, 공이 안 밀린다 | [pdJR9DvzZNA](https://youtube.com/shorts/pdJR9DvzZNA) | 0:14 | 예약됨 | 없음 | @jinhyeok_golf `Dgli4HWTDqM` |
+| 14 | 12-19 19:30 | 드라이버 260m, 반동을 써라 | [ZYGVqoN3Up8](https://youtube.com/shorts/ZYGVqoN3Up8) | 0:06 | 예약됨 | 없음 | @jinhyeok_golf `Dg8pzRCSRNR` |
+| 15 | 12-19 20:15 | 정타 안 맞으면, 간격부터 본다 | [lw4ft_lVUVQ](https://youtube.com/shorts/lw4ft_lVUVQ) | 0:13 | 예약됨 | 없음 | @ssopro0925 `DgrvY7xNSo9` |
+| 16 | 12-19 21:00 | 뒷땅 탈출, 공부터 눌러라 | [ZgoYAiBbDi4](https://youtube.com/shorts/ZgoYAiBbDi4) | 0:13 | 예약됨 | 없음 | @ssopro0925 `DguULtLNtlM` |
+| 17 | 12-19 21:45 | 퍼팅 30cm, 겨울엔 이 연습 | [vZCRYC6B3po](https://youtube.com/shorts/vZCRYC6B3po) | 0:10 | 예약됨 | 없음 | @keunhwa_857 `DhDJXIahTk_` |
+| 18 | 12-19 22:30 | 그립 힘 빼지 마라, 채가 돈다 | [zeEkHn0iJEY](https://youtube.com/shorts/zeEkHn0iJEY) | 0:15 | 예약됨 | 없음 | @keunhwa_857 `DfW-N-EPwyu` |
+| 19 | 12-19 23:15 | 체크 스톱, 모래에서도 통한다 | [M1dbQCfkMt0](https://youtube.com/shorts/M1dbQCfkMt0) | 0:14 | 예약됨 | 없음 | @jay_squizzle `DgMhykgTZ5j` |
+| 20 | 12-20 00:00 | 삼각형, 작아지면 끝 | [5xmnmCLMIkM](https://youtube.com/shorts/5xmnmCLMIkM) | 0:12 | 예약됨 | 없음 | @jay_squizzle `Dg7IfOhTvlb` |
+
+> **10번(토미 플릿우드, 그린 위 루틴 · `DYSdYIAOVAf`)은 대표님 지시("10번빼고 업로드")로 편성에서 제외 — 올리지 않았습니다.**
+> 저작권: 19편 모두 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 예약 · Shorts 목록 `알림` 열 19편 전부 `—`(소유권 주장 없음).
+> 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-18 20:30·21:15·22:00·22:45·23:30 → 12-19 00:15·01:00·01:45·02:30·03:15·04:00·04:45·05:30·06:15·07:00·07:45·08:30·09:15·10:00 → KST 12-19 10:30·11:15·12:00·12:45·13:30·14:15·15:00·15:45·16:30·17:15·18:00·18:45·19:30·20:15·21:00·21:45·22:30·23:15·(12-20)00:00 과 1:1 일치. 20번은 날짜도 `2026. 12. 20.`로 지정. (Shorts 목록 예약 날짜 열: 01~05번 12.18, 06~20번 12.19 = GMT-0500 현지 날짜)
+> 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 저장된 텍스트 전문 대조(19/19 일치). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-d1219/upload_texts.md`.
+> 시청자층: 업로드 창 `아니요, 아동용이 아닙니다` 선택 상태 확인. 커뮤니티 가이드 초기 검토 진행 중 떠오른 "콘텐츠를 아직 검토 중입니다" 확인 창은 08·14번에서 확인 후 예약 진행(이후 `검사가 완료되었습니다`·목록 알림 `—` 확인).
+> 일일 업로드 한도 경고는 19편 전부에서 뜨지 않았습니다.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
