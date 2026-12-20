@@ -3,7 +3,7 @@
 채널: [세모골](https://www.youtube.com/channel/UCymocA481KXqTgV1hwWnXUA)
 목적: 공개 쇼츠 전체의 **소유권 주장(Content ID)** 과 **'기타 알림 있음'** 을 빠짐없이 확인·기록합니다.
 
-최종 갱신: 2026-12-09
+최종 갱신: 2026-12-20
 
 ---
 
@@ -59,7 +59,7 @@
 ## 4. 운영 기준
 
 1. **주장이 붙으면 영향 여부와 무관하게** 편수·링크·권리자를 기록하고 공유합니다.
-2. 도달범위 제한·경고가 없으면 **공개 유지가 기본**입니다.
+2. 2026-12-20 대표님 지시("저작권 문제가 있는 세모골 영상은 비공개")에 따라, 소유권 주장이 잡힌 영상은 도달범위·채널 영향 여부와 무관하게 **비공개 전환이 기본**입니다.
 3. `조치 취하기(이의신청)`는 **임의로 누르지 않습니다.** 대표님 판단 후 진행합니다.
 4. 같은 영상이 두 번 올라간 경우, **삭제 전 반드시 승인**을 받습니다.
    스튜디오에 "처리 중단됨"으로 보여도 실제 재생·조회가 쌓일 수 있어 실패로 단정하지 않습니다.
@@ -69,10 +69,22 @@
 
 ---
 
-## 5. 2026-12-20 신규 기록 (1건)
+## 5. 2026-12-20 전수 확인 및 비공개 전환 (9편)
+
+대표님 지시(#9764, 2026-12-20 12:42 KST) **"저작권 문제가 있는 세모골 영상은 비공개."** 에 따라, Studio → 콘텐츠 → Shorts → 필터 `소유권 주장`으로 잡힌 **9편 전부**를 **비공개**로 전환·저장했습니다. 전환 후 같은 필터 목록에서 9편 모두 `기타 알림 있음` · `비공개` 확인(스크린샷 `browser/semogol-1220-claims-all-private-2026-12-20-124951.png`). 동영상(롱폼)·라이브 탭에는 소유권 주장 건이 없었습니다.
 
 | # | 업로드 | 제목 | 영상 ID / 링크 | 구간 | 유형 | 신고자 / 자산 | 도달범위 영향 | 채널 경고 | 판정 | 비고 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-20 (예약 23:00 KST) | 어긋난 싱크, 하나씩 맞춰라 | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | —(미확인) | 저작권 오디오 | Öwnboss, Sevek — `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` | 없음 ("동영상 도달범위에 영향을 미치지 않습니다") | 없음 ("채널에 미치는 영향 없음 · 저작권 위반 경고 아님") | 주장 있음·유지 | 원본 @jinhyeok_golf `DgjWJBKghZz` · 스크린샷 `browser/semogol-1220-16-claim-2026-12-20-114356.png` · 예약 유지 |
+| 1 | 2026-12-20 (12-20 16번) | 어긋난 싱크, 하나씩 맞춰라 | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | —(미확인) | 저작권·오디오 | Öwnboss, Sevek — `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` | 없음 ("동영상 도달범위에 영향을 미치지 않습니다") | 없음 ("채널에 미치는 영향 없음 · 저작권 위반 경고 아님") | 주장 있음·**비공개 전환** | 원본 @jinhyeok_golf `DgjWJBKghZz` · 스크린샷 `browser/semogol-1220-16-claim-2026-12-20-114356.png` · 기존 `예약됨`(23:00) → **비공개**(12:44 KST · 예약 취소) |
+| 2 | 2026-12-18 (13번) | 드라이버 헤드, 어디에 두나 | [kd2tZZjZ3y4](https://youtube.com/shorts/kd2tZZjZ3y4) | 0:00~0:09 | 저작권·오디오 | WMG(Atlantic Records) — `Come Check This (Extended Mix)` (FETISH) | 없음 | 없음 | 주장 있음·**비공개 전환** | 원본 @ssopro0925 `DQT06COEt8s` · 기존 `공개` → **비공개** |
+| 3 | 2026-12-18 (10번) | 토미 플릿우드, 초슬로모션 | [mPDlVwtXPuU](https://youtube.com/shorts/mPDlVwtXPuU) | 0:00~0:12 | 저작권·오디오 | Interstreet Recordings(excape.) — `DREAMS COME TRUE` | 없음 | 없음 | 주장 있음·**비공개 전환** | 원본 @dpworldtour `DT0Nz4bCHY9` · 기존 `공개` → **비공개** |
+| 4 | 2026-12-09 | 타이거 우즈, 47 피트 롱펏 버디 #골프 #Shorts | [ztqOGxFp6Xw](https://youtube.com/shorts/ztqOGxFp6Xw) | 0:02~0:13 | 저작권·영상 | PGATOUR — `2026_hero_world_challenge_eif_pga_tour_day1_part_2_Dec_3` | 없음 | 없음 | 주장 있음·**비공개 전환** | PGA TOUR 공식 영상 · 기존 `공개` → **비공개** |
+| 5 | 2026-12-09 | 톰 김, 70 피트 샷 이글 #골프 #Shorts | [WpGW8taxd9U](https://youtube.com/shorts/WpGW8taxd9U) | 0:00~0:12 | 저작권·영상 | PGATOUR — `2026_hero_world_challenge_eif_pga_tour_day3_part_1_Dec_5` | 없음 | 없음 | 주장 있음·**비공개 전환** | PGA TOUR 공식 영상 · 기존 `공개` → **비공개** |
+| 6 | 2026-12-09 | 김시우, 31 야드 이글 홀아웃 #골프 #Shorts | [B_Gsbe2U6OI](https://youtube.com/shorts/B_Gsbe2U6OI) | 0:00~0:17 | 저작권·시청각 | PGATOUR — `PGA Tour Highlights \| Round 2 \| Hero World Challenge \| 2026` | 없음 | 없음 | 주장 있음·**비공개 전환** | PGA TOUR 공식 영상 · 기존 `공개` → **비공개** |
+| 7 | 2026-12-09 | 로리 매킬로이, 224 야드 어프로치로 이글 #골프 #Shorts | [7eVcDvGBAxU](https://youtube.com/shorts/7eVcDvGBAxU) | 0:06~0:17 | 저작권·시청각 | PGATOUR — `2026_tour_championship_eif_pga_tour_day4_part_1_Aug_30` | 없음 | 없음 | 주장 있음·**비공개 전환** | PGA TOUR 공식 영상 · 기존 `공개` → **비공개** |
+| 8 | 2025-08-31 | 드라이버를 400m 치다니 | [iKQHD877qxA](https://youtube.com/shorts/iKQHD877qxA) | 0:02~0:33 | 저작권·영상 | SBS Medianet — `[2025 KLPGA] 잘못 친 티샷! 카트 도로 맞고 구르더니..역대급 명장면 탄생_KG 레이디스 오픈 FR` | 없음 | 없음 | 주장 있음·**비공개 전환** | 12-09 표의 '기타 알림 있음' 원인 확인(소유권 주장) · 기존 `공개` → **비공개** |
+| 9 | 2025-08-23 | 로리맥길로이 친구의 퍼팅실력 | [yzkeMlzGeGA](https://youtube.com/shorts/yzkeMlzGeGA) | 0:03~0:26 | 저작권·영상 | PGATOUR — `2025_TOUR_Championship_ESPN1_day2_part_2_Aug_22` | 없음 | 없음 | 주장 있음·**비공개 전환** | 12-09 표의 '기타 알림 있음' 원인 확인(소유권 주장) · 기존 `공개` → **비공개** |
 
-- 12-18 10번·13번 오디오 소유권 주장 2건은 `docs/uploaded-shorts.md`의 12-18 기록에만 남아 있어 이 표로는 아직 옮기지 않았습니다(다음 전수 점검 때 함께 확인).
+- 위 9편은 모두 스튜디오 초기 검토상 "동영상 도달범위에 영향을 미치지 않습니다 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)"이었으나, 지시에 따라 전부 비공개로 전환했습니다.
+- 전환 경로: 79P_quzjjR8·kd2tZZjZ3y4는 동영상 세부정보 → 공개 상태 `비공개` → 저장, 나머지 7편은 Shorts 목록에서 선택 → `수정 → 공개 상태 → 비공개 → 동영상 업데이트`("동영상 7개 중 7개가 업데이트되었습니다").
+- 12-18 10번·13번 오디오 소유권 주장 2건을 이번 확인에서 이 표로 옮겼습니다. 당시 `docs/uploaded-shorts.md` 12-18 및 12-20 기록에도 같은 내용이 반영되어 있습니다.

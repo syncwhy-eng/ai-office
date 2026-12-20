@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-20 (세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드)
+최종 갱신: 2026-12-20 (세모골 소유권 주장 9편 비공개 전환 · 세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드)
 
 ---
 
@@ -53,10 +53,12 @@
 | 2025-09-04 | 이런 적 다들 있으시죠? | 0:13 | 251 | — |
 | 2025-09-03 | 목숨걸고 카메라맨 | 0:10 | 350 | — |
 | 2025-09-01 | 찰리 우즈 관련 홀인원 쇼츠 (제목 확인 필요) | 0:22 | 328 | — |
-| 2025-08-31 | 드라이버를 400m 치다니 | 0:34 | 1,320 | ⚠ **기타 알림 있음** |
+| 2025-08-31 | 드라이버를 400m 치다니 ([iKQHD877qxA](https://youtube.com/shorts/iKQHD877qxA)) | 0:34 | 1,320 | ⚠ **기타 알림 있음** → 소유권 주장 · 2026-12-20 **비공개** |
 | 2025-08-30 | 유현주 프로 관련 쇼츠 (제목 확인 필요) | — | 1,845 | — |
+| 2025-08-23 | 로리맥길로이 친구의 퍼팅실력 ([yzkeMlzGeGA](https://youtube.com/shorts/yzkeMlzGeGA)) | 0:27 | 988 | ⚠ **기타 알림 있음** → 소유권 주장 · 2026-12-20 **비공개** |
 
 > 제목이 "확인 필요"인 행은 화면 캡처의 글자가 흐려 정확히 읽지 못한 것입니다. 추측해서 채우지 않습니다.
+> 2026-12-20 확인: 위 2025년 게시물 중 '드라이버를 400m 치다니'(iKQHD877qxA)와 '로리맥길로이 친구의 퍼팅실력'(yzkeMlzGeGA)에 소유권 주장이 잡혀 있어 **비공개**로 전환했습니다. 상세는 [docs/semogol-copyright-audit.md](semogol-copyright-audit.md) 5장.
 
 ---
 
@@ -241,10 +243,10 @@
 | 07 | 12-18 16:30 | 토미 플릿우드, 아들과 홀인원 | [R-PpeITzJvA](https://youtube.com/shorts/R-PpeITzJvA) | 0:13 | 예약됨 | 없음 | @themasters `DW4edGMApIF` |
 | 08 | 12-18 17:15 | 토미 플릿우드, 퍼팅 | [jPKXALMsO34](https://youtube.com/shorts/jPKXALMsO34) | 0:14 | 예약됨 | 없음 | @officialtommyfleetwood `DYUYOqIqEW_` |
 | 09 | 12-18 18:00 | 토미 플릿우드, 왼손으로 치면? | [ttSJ5BHMT1k](https://youtube.com/shorts/ttSJ5BHMT1k) | 0:14 | 예약됨 | 없음 | @taylormadegolf `DSfirUKj_Kb` |
-| 10 | 12-18 18:45 | 토미 플릿우드, 초슬로모션 | [mPDlVwtXPuU](https://youtube.com/shorts/mPDlVwtXPuU) | 0:12 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @dpworldtour `DT0Nz4bCHY9` |
+| 10 | 12-18 18:45 | 토미 플릿우드, 초슬로모션 | [mPDlVwtXPuU](https://youtube.com/shorts/mPDlVwtXPuU) | 0:12 | **비공개** (2026-12-20 전환) | **기타 알림 있음(소유권 주장 · 오디오)** | @dpworldtour `DT0Nz4bCHY9` |
 | 11 | 12-18 19:30 | 슬라이스 원인, 겨드랑이에 수건 | [TludyWa0vWE](https://youtube.com/shorts/TludyWa0vWE) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DZAKW9zzWxE` |
 | 12 | 12-18 20:15 | 드라이버와 아이언, 느낌이 다르다 | [fnxZR3nOAAY](https://youtube.com/shorts/fnxZR3nOAAY) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DhAtZ0wxJVg` |
-| 13 | 12-18 21:00 | 드라이버 헤드, 어디에 두나 | [kd2tZZjZ3y4](https://youtube.com/shorts/kd2tZZjZ3y4) | 0:10 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @ssopro0925 `DQT06COEt8s` |
+| 13 | 12-18 21:00 | 드라이버 헤드, 어디에 두나 | [kd2tZZjZ3y4](https://youtube.com/shorts/kd2tZZjZ3y4) | 0:10 | **비공개** (2026-12-20 전환) | **기타 알림 있음(소유권 주장 · 오디오)** | @ssopro0925 `DQT06COEt8s` |
 | 14 | 12-18 21:45 | 7번 아이언, 120m vs 160m | [iyEw7uyoMAA](https://youtube.com/shorts/iyEw7uyoMAA) | 0:11 | 예약됨 | 없음 | @jinhyeok_golf `Dgqrj10yNlW` |
 | 15 | 12-18 22:30 | 이수진 프로, 스윙 궤도 | [cI02ShJEU-w](https://youtube.com/shorts/cI02ShJEU-w) | 0:08 | 예약됨 | 없음 | @leesujin_3 (via @golf_room `Dg6ECyNCcny`) |
 | 16 | 12-18 23:15 | 양혜진 프로, 완벽한 타원궤도 | [0ATwiKAzHeU](https://youtube.com/shorts/0ATwiKAzHeU) | 0:08 | 예약됨 | 없음 | @yang_coach_go (via @golf_room `Dg7RAg2k8gX`) |
@@ -253,7 +255,7 @@
 | 19 | 12-19 01:30 | 임팩트 순간, 생각보다 단순하다 | [WafEE7r4tdE](https://youtube.com/shorts/WafEE7r4tdE) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DZPlE5YTwmQ` |
 | 20 | 12-19 02:15 | 경사지 정렬, 발이 아니라 무릎 | [lXQaLEWycTU](https://youtube.com/shorts/lXQaLEWycTU) | 0:11 | 예약됨 | 없음 | @keunhwa_857 `Dety_qHpxE2` |
 
-> 저작권: 18편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다" · Shorts 목록 `알림` 열 `—`. **10번·13번은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 스튜디오 초기 검토 기준 둘 다 "도달범위 영향 없음 · 채널에 미치는 영향 없음"(10번: `DREAMS COME TRUE` / `excape.` · 13번: `Come Check This (Extended Mix)` / `FETISH`). 예약은 그대로 진행.
+> 저작권: 18편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다" · Shorts 목록 `알림` 열 `—`. **10번·13번은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 스튜디오 초기 검토 기준 둘 다 "도달범위 영향 없음 · 채널에 미치는 영향 없음"(10번: `DREAMS COME TRUE` / `excape.` · 13번: `Come Check This (Extended Mix)` / `FETISH`). 예약은 그대로 진행했으나 **2026-12-20 대표님 지시("저작권 문제가 있는 세모골 영상은 비공개")로 10번·13번 모두 비공개 전환**.
 > 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-17 22:00·22:45·23:30 → 12-18 00:15·01:00·01:45·02:30·03:15·04:00·04:45·05:30·06:15·07:00·07:45·08:30·09:15 → 12-18 10:00·10:45·11:30·12:15 → KST 12-18 12:00·12:45·13:30·14:15·15:00·15:45·16:30·17:15·18:00·18:45·19:30·20:15·21:00·21:45·22:30·23:15·(12-19)00:00·00:45·01:30·02:15 과 1:1 일치. 17~20번은 날짜도 `2026. 12. 19.`로 지정.
 > 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(20/20 일치). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-d1218/upload_texts.md`.
 > 7번은 목록에 "동영상 처리가 예상보다 오래 걸리고 있습니다" 문구가 떴지만 `예약됨`·알림 `—` 상태였습니다.
@@ -313,7 +315,7 @@
 | 13 | 12-20 20:45 | 프로와 아마추어, 때리는 힘이 다르다 | [Eya8zz2snhs](https://youtube.com/shorts/Eya8zz2snhs) | 0:14 | 예약됨 | 없음 | @jinhyeok_golf `Dgvx_FIS_Tk` |
 | 14 | 12-20 21:30 | 생각이 많을 때, 딱 하나만 남겨라 | [BW_HL1IJNgU](https://youtube.com/shorts/BW_HL1IJNgU) | 0:13 | 예약됨 | 없음 | @kimminjunpro `DgpXJpVRIGv` |
 | 15 | 12-20 22:15 | 이근화 프로, 아이언 스윙 | [VTZatzYcdUc](https://youtube.com/shorts/VTZatzYcdUc) | 0:14 | 예약됨 | 없음 | @keunhwa_857 `DftcVreJIMd` |
-| 16 | 12-20 23:00 | 어긋난 싱크, 하나씩 맞춰라 | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | 0:12 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @jinhyeok_golf `DgjWJBKghZz` |
+| 16 | 12-20 23:00 | 어긋난 싱크, 하나씩 맞춰라 | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | 0:12 | **비공개** (2026-12-20 12:44 전환 · 예약 취소) | **기타 알림 있음(소유권 주장 · 오디오)** | @jinhyeok_golf `DgjWJBKghZz` |
 | 17 | 12-20 23:45 | 손을 언제 던질까, 타이밍이다 | [FfQqvkHJy1I](https://youtube.com/shorts/FfQqvkHJy1I) | 0:16 | 예약됨 | 없음 | @jinhyeok_golf `Dg6IAi3gEKT` |
 | 18 | 12-21 00:30 | 눌렀다가 팡, 지면을 눌러라 | [fjz3AQvvzqI](https://youtube.com/shorts/fjz3AQvvzqI) | 0:10 | 예약됨 | 없음 | @kimminjunpro `Dg48JU-zpA1` |
 | 19 | 12-21 01:15 | 아이언 150m, 툭 떨어뜨려라 | [p8x5BSIdfbI](https://youtube.com/shorts/p8x5BSIdfbI) | 0:14 | 예약됨 | 없음 | @ssopro0925 `Dg7YCkbyVdL` |
@@ -321,7 +323,7 @@
 
 > **보류(미업로드)**: 03 `DgnkHQHpb_O` · 04 `DgnkHQVG2I9` · 05 `DgnkHP_Dc74` (@tgrliveevents) — 대표님 문구 수정 지시로 올리지 않음. 새 문구 확정 후 슬롯 13:15·14:00·14:45에 재렌더·재예약 예정.
 > 재작업 3안 시트: `downloads/semogol-1220-3-4-5-rework.png` (제작 `work/semogol-daily-1220/make_rework_sheet.py`) — 3번 ①아이언 맞고도/고개가 안 든다 ②클럽은 벌써 하늘로/눈은 아직 땅 ③공 안 보고도/어디 갔는지 안다 · 4번 ①아이언 한 방에/디봇이 저만큼 ②잔디 뿌리째/뜯어버린다 ③공보다 먼저 튀는 것/디봇부터 봐라 · 5번 ①맞고 나서/한참을 안 움직인다 ②오른발 뒤꿈치/아직도 들려있다 ③클럽은 등 뒤로/눈은 공만 쫓는다. (원본 3편은 오디오가 무음이라 타구음 문구 제외.)
-> 저작권: 16편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." · Shorts 목록 `알림` 열 `—`. **16번(어긋난 싱크, 하나씩 맞춰라)은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 자산 `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` / `Öwnboss, Sevek` · 스튜디오 초기 검토 "동영상 도달범위에 영향을 미치지 않습니다 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)". 12-18 10·13번 선례와 같은 유형이라 예약 유지. 스크린샷 `browser/semogol-1220-16-claim-2026-12-20-114356.png`.
+> 저작권: 16편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." · Shorts 목록 `알림` 열 `—`. **16번(어긋난 싱크, 하나씩 맞춰라)은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 자산 `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` / `Öwnboss, Sevek` · 스튜디오 초기 검토 "동영상 도달범위에 영향을 미치지 않습니다 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)". 12-18 10·13번 선례와 같은 유형이라 예약을 유지했으나, **2026-12-20 12:44 KST 대표님 지시로 비공개 전환**(예약 취소). 스크린샷 `browser/semogol-1220-16-claim-2026-12-20-114356.png`.
 > 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-19 21:45·22:30 → 12-20 01:30·02:15·03:00·03:45·04:30·05:15·06:00·06:45·07:30·08:15·09:00·09:45·10:30·11:15·12:00 → KST 12-20 11:45·12:30·15:30·16:15·17:00·17:45·18:30·19:15·20:00·20:45·21:30·22:15·23:00·23:45·(12-21)00:30·01:15·02:00 과 1:1 일치. 18~20번은 날짜도 `2026. 12. 21.`로 지정.
 > 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(17/17 일치, 목록 표시는 줄바꿈이 공백으로 보임). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-daily-1220/upload_texts.md`.
 > 시청자층: `아니요, 아동용이 아닙니다`. 일일 업로드 한도 경고 없음. 1번(GZX_CrlyQdg)은 11:45 KST를 지나며 공개 전환됨(목록 게시일 12-19 = 현지 GMT-0500 날짜).
@@ -583,3 +585,25 @@
 ### 이전 게시분 (2026-12-09 ~ 12-12)
 
 익쏘공은 12-09 밤 2편으로 시작해 12-12까지 9편이 공개되어 있습니다(유프로치 v3 `RmcdkgNaoYk`·재업로드 3편 `H82aWxaS_VY`·`2GCcU-0OMzc`·`5YgNPFcN7eE`·3m 벙커 `7ShOGvmykoA`·숏게임 `wo55SoriKM8`·퍼팅 `pCUrFnSVyZk`·야간 라운드 `gT-guxQolxY` 등). 경위는 `memory/topics/ikssogong/TOPIC.md` 참고.
+
+---
+
+## 8. 2026-12-20 소유권 주장 영상 비공개 전환 (세모골 9편)
+
+대표님 지시(#9764, 2026-12-20 12:42 KST) **"저작권 문제가 있는 세모골 영상은 비공개."** 에 따라, YouTube Studio → 콘텐츠 → Shorts → 필터 `소유권 주장`에 잡힌 **9편 전부**를 **비공개**로 전환·저장했습니다. Studio 목록에서 9편 모두 `기타 알림 있음`·`비공개` 표시 확인(스크린샷 `browser/semogol-1220-claims-all-private-2026-12-20-124951.png`). 동영상(롱폼)·라이브 탭에는 소유권 주장 건이 없었습니다.
+
+| # | 제목 | YouTube ID | 업로드 | 기존 상태 | 변경 후 | 주장 유형 · 신고자 / 자산 |
+|---|---|---|---|---|---|---|
+| 1 | 어긋난 싱크, 하나씩 맞춰라 (12-20 16번) | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | 12-20 | 예약됨 (23:00) | **비공개** (12:44 KST · 예약 취소) | 저작권·오디오 — Öwnboss, Sevek / `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` |
+| 2 | 드라이버 헤드, 어디에 두나 (12-18 13번) | [kd2tZZjZ3y4](https://youtube.com/shorts/kd2tZZjZ3y4) | 12-18 | 공개 | **비공개** | 저작권·오디오 — WMG(Atlantic Records) / `Come Check This (Extended Mix)` (FETISH) · 0:00~0:09 |
+| 3 | 토미 플릿우드, 초슬로모션 (12-18 10번) | [mPDlVwtXPuU](https://youtube.com/shorts/mPDlVwtXPuU) | 12-18 | 공개 | **비공개** | 저작권·오디오 — Interstreet Recordings(excape.) / `DREAMS COME TRUE` · 0:00~0:12 |
+| 4 | 타이거 우즈, 47 피트 롱펏 버디 #골프 #Shorts | [ztqOGxFp6Xw](https://youtube.com/shorts/ztqOGxFp6Xw) | 12-09 | 공개 | **비공개** | 저작권·영상 — PGATOUR / `2026_hero_world_challenge_eif_pga_tour_day1_part_2_Dec_3` · 0:02~0:13 |
+| 5 | 톰 김, 70 피트 샷 이글 #골프 #Shorts | [WpGW8taxd9U](https://youtube.com/shorts/WpGW8taxd9U) | 12-09 | 공개 | **비공개** | 저작권·영상 — PGATOUR / `2026_hero_world_challenge_eif_pga_tour_day3_part_1_Dec_5` · 0:00~0:12 |
+| 6 | 김시우, 31 야드 이글 홀아웃 #골프 #Shorts | [B_Gsbe2U6OI](https://youtube.com/shorts/B_Gsbe2U6OI) | 12-09 | 공개 | **비공개** | 저작권·시청각 — PGATOUR / `PGA Tour Highlights \| Round 2 \| Hero World Challenge \| 2026` · 0:00~0:17 |
+| 7 | 로리 매킬로이, 224 야드 어프로치로 이글 #골프 #Shorts | [7eVcDvGBAxU](https://youtube.com/shorts/7eVcDvGBAxU) | 12-09 | 공개 | **비공개** | 저작권·시청각 — PGATOUR / `2026_tour_championship_eif_pga_tour_day4_part_1_Aug_30` · 0:06~0:17 |
+| 8 | 드라이버를 400m 치다니 | [iKQHD877qxA](https://youtube.com/shorts/iKQHD877qxA) | 2025-08-31 | 공개 | **비공개** | 저작권·영상 — SBS Medianet / `[2025 KLPGA] 잘못 친 티샷! 카트 도로 맞고 구르더니..역대급 명장면 탄생_KG 레이디스 오픈 FR` · 0:02~0:33 |
+| 9 | 로리맥길로이 친구의 퍼팅실력 | [yzkeMlzGeGA](https://youtube.com/shorts/yzkeMlzGeGA) | 2025-08-23 | 공개 | **비공개** | 저작권·영상 — PGATOUR / `2025_TOUR_Championship_ESPN1_day2_part_2_Aug_22` · 0:03~0:26 |
+
+- 9편 모두 스튜디오 초기 검토상 "동영상 도달범위에 영향을 미치지 않음 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)"이었으나, 지시에 따라 영향 여부와 무관하게 전부 비공개로 전환했습니다.
+- 전환 경로: 79P_quzjjR8·kd2tZZjZ3y4는 동영상 세부정보 → 공개 상태 `비공개` → 저장, 나머지 7편은 Shorts 목록에서 7개 선택 → `수정 → 공개 상태 → 비공개 → 동영상 업데이트`("동영상 7개 중 7개가 업데이트되었습니다").
+- 주장 상세(신고자·자산·구간) 출처: 각 영상 Studio `소유권 주장` 탭. 전체 표는 [docs/semogol-copyright-audit.md](semogol-copyright-audit.md) 5장.
