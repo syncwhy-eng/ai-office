@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-20 (익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드 · 세모골 12-19 19편 예약 업로드, 10번 제외)
+최종 갱신: 2026-12-20 (세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드)
 
 ---
 
@@ -291,6 +291,41 @@
 > 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 저장된 텍스트 전문 대조(19/19 일치). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-d1219/upload_texts.md`.
 > 시청자층: 업로드 창 `아니요, 아동용이 아닙니다` 선택 상태 확인. 커뮤니티 가이드 초기 검토 진행 중 떠오른 "콘텐츠를 아직 검토 중입니다" 확인 창은 08·14번에서 확인 후 예약 진행(이후 `검사가 완료되었습니다`·목록 알림 `—` 확인).
 > 일일 업로드 한도 경고는 19편 전부에서 뜨지 않았습니다.
+
+### 2026-12-20 17편 (01·02·06~20번 · 11:45~12-21 02:00 KST, 45분 간격 예약 · 3·4·5번 보류)
+
+`handoffs/🚀-세모골-12-20-20편-예약-업로드` 작업. 대표님이 20편 전체 업로드를 승인("업로드")한 뒤, 업로드 도중 세 번의 수정 지시가 와서 **3번·4번·5번을 빼고 나머지 17편**(01·02·06~20번)만 `work/semogol-daily-1220/upload_texts.md` 원문 그대로 예약했습니다.
+- 3번: "3번 썸네일 좀 바꿔. 프로는 임팩트가 다르다. 이거 너무 재미없는 것 같아."
+- 4번: "4번도 썸네일 제목이 좀 재미없어."
+- 5번: "프로는 다르다, 이런 거 이제 그만해." → 3·4·5번 모두 기존 문구(설명조) 폐기, 실제 장면 포인트 기반 헤드라인 3안씩(3×3)을 `downloads/semogol-1220-3-4-5-rework.png` 시트로 보고. **3·4·5번 슬롯(13:15·14:00·14:45 KST)은 비워 둠.**
+
+| # | 슬롯 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 12-20 11:45 | 문정민 프로, 아름다운 임팩트 | [GZX_CrlyQdg](https://youtube.com/shorts/GZX_CrlyQdg) | 0:07 | 공개 (12-20 11:45 전환) | 없음 | @m_jeong_m (via @golf_room) `Dg82noflbPT` |
+| 02 | 12-20 12:30 | 문서율 프로, 타원 궤도의 정석 | [MFxEP-b2SgM](https://youtube.com/shorts/MFxEP-b2SgM) | 0:06 | 예약됨 | 없음 | @m_vv_y (via @golf_room) `Dg-GGrwIyqu` |
+| 06 | 12-20 15:30 | 히어로 월드 챌린지, 최종 라운드 스윙 | [ejpOAgojGIo](https://youtube.com/shorts/ejpOAgojGIo) | 0:05 | 예약됨 | 없음 | @tgrliveevents `DgnkHOtDptQ` |
+| 07 | 12-20 16:15 | 임팩트 순간, 천천히 봐라 | [NVLueusep6E](https://youtube.com/shorts/NVLueusep6E) | 0:14 | 예약됨 | 없음 | @taylormadegolf `DgxokamxGsk` |
+| 08 | 12-20 17:00 | 퍼터로 150야드, 4피트에 붙였다 | [BShQ07TozwQ](https://youtube.com/shorts/BShQ07TozwQ) | 0:11 | 예약됨 | 없음 | @pgatour `DhCMzGFz6zM` |
+| 09 | 12-20 17:45 | 427야드 파4, 티샷이 그린으로 | [UKDso8jNaUM](https://youtube.com/shorts/UKDso8jNaUM) | 0:15 | 예약됨 | 없음 | @dpworldtour `Dgg_rMazTsw` |
+| 10 | 12-20 18:30 | 찰리 우즈, 운도 실력이다 | [ED6KL-5zu5M](https://youtube.com/shorts/ED6KL-5zu5M) | 0:15 | 예약됨 | 없음 | @golfoncbs `Dg8h4zZvzmp` |
+| 11 | 12-20 19:15 | 내 구질은 뭘까, 집에서 바로 체크 | [eENyaTRTCWs](https://youtube.com/shorts/eENyaTRTCWs) | 0:11 | 예약됨 | 없음 | @kimminjunpro `DhF0SCLRDJ3` |
+| 12 | 12-20 20:00 | 드라이버 260m, 하체를 움직여라 | [V44sDHMcJEc](https://youtube.com/shorts/V44sDHMcJEc) | 0:14 | 예약됨 | 없음 | @jinhyeok_golf `Dg3ftZZy5ex` |
+| 13 | 12-20 20:45 | 프로와 아마추어, 때리는 힘이 다르다 | [Eya8zz2snhs](https://youtube.com/shorts/Eya8zz2snhs) | 0:14 | 예약됨 | 없음 | @jinhyeok_golf `Dgvx_FIS_Tk` |
+| 14 | 12-20 21:30 | 생각이 많을 때, 딱 하나만 남겨라 | [BW_HL1IJNgU](https://youtube.com/shorts/BW_HL1IJNgU) | 0:13 | 예약됨 | 없음 | @kimminjunpro `DgpXJpVRIGv` |
+| 15 | 12-20 22:15 | 이근화 프로, 아이언 스윙 | [VTZatzYcdUc](https://youtube.com/shorts/VTZatzYcdUc) | 0:14 | 예약됨 | 없음 | @keunhwa_857 `DftcVreJIMd` |
+| 16 | 12-20 23:00 | 어긋난 싱크, 하나씩 맞춰라 | [79P_quzjjR8](https://youtube.com/shorts/79P_quzjjR8) | 0:12 | 예약됨 | **기타 알림 있음(소유권 주장 · 오디오)** | @jinhyeok_golf `DgjWJBKghZz` |
+| 17 | 12-20 23:45 | 손을 언제 던질까, 타이밍이다 | [FfQqvkHJy1I](https://youtube.com/shorts/FfQqvkHJy1I) | 0:16 | 예약됨 | 없음 | @jinhyeok_golf `Dg6IAi3gEKT` |
+| 18 | 12-21 00:30 | 눌렀다가 팡, 지면을 눌러라 | [fjz3AQvvzqI](https://youtube.com/shorts/fjz3AQvvzqI) | 0:10 | 예약됨 | 없음 | @kimminjunpro `Dg48JU-zpA1` |
+| 19 | 12-21 01:15 | 아이언 150m, 툭 떨어뜨려라 | [p8x5BSIdfbI](https://youtube.com/shorts/p8x5BSIdfbI) | 0:14 | 예약됨 | 없음 | @ssopro0925 `Dg7YCkbyVdL` |
+| 20 | 12-21 02:00 | 드라이버 어드레스, 체중 어디에 두나 | [Md9JHpBJzC8](https://youtube.com/shorts/Md9JHpBJzC8) | 0:14 | 예약됨 | 없음 | @ssopro0925 `DgzdwbXNMyn` |
+
+> **보류(미업로드)**: 03 `DgnkHQHpb_O` · 04 `DgnkHQVG2I9` · 05 `DgnkHP_Dc74` (@tgrliveevents) — 대표님 문구 수정 지시로 올리지 않음. 새 문구 확정 후 슬롯 13:15·14:00·14:45에 재렌더·재예약 예정.
+> 재작업 3안 시트: `downloads/semogol-1220-3-4-5-rework.png` (제작 `work/semogol-daily-1220/make_rework_sheet.py`) — 3번 ①아이언 맞고도/고개가 안 든다 ②클럽은 벌써 하늘로/눈은 아직 땅 ③공 안 보고도/어디 갔는지 안다 · 4번 ①아이언 한 방에/디봇이 저만큼 ②잔디 뿌리째/뜯어버린다 ③공보다 먼저 튀는 것/디봇부터 봐라 · 5번 ①맞고 나서/한참을 안 움직인다 ②오른발 뒤꿈치/아직도 들려있다 ③클럽은 등 뒤로/눈은 공만 쫓는다. (원본 3편은 오디오가 무음이라 타구음 문구 제외.)
+> 저작권: 16편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." · Shorts 목록 `알림` 열 `—`. **16번(어긋난 싱크, 하나씩 맞춰라)은 소유권 주장(오디오 트랙)이 잡혀 목록 `알림` 열 `기타 알림 있음`** — 자산 `Move Your Body (One Foot Skank) [feat. Majestic & Local] (Extended Mix)` / `Öwnboss, Sevek` · 스튜디오 초기 검토 "동영상 도달범위에 영향을 미치지 않습니다 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)". 12-18 10·13번 선례와 같은 유형이라 예약 유지. 스크린샷 `browser/semogol-1220-16-claim-2026-12-20-114356.png`.
+> 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-19 21:45·22:30 → 12-20 01:30·02:15·03:00·03:45·04:30·05:15·06:00·06:45·07:30·08:15·09:00·09:45·10:30·11:15·12:00 → KST 12-20 11:45·12:30·15:30·16:15·17:00·17:45·18:30·19:15·20:00·20:45·21:30·22:15·23:00·23:45·(12-21)00:30·01:15·02:00 과 1:1 일치. 18~20번은 날짜도 `2026. 12. 21.`로 지정.
+> 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(17/17 일치, 목록 표시는 줄바꿈이 공백으로 보임). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-daily-1220/upload_texts.md`.
+> 시청자층: `아니요, 아동용이 아닙니다`. 일일 업로드 한도 경고 없음. 1번(GZX_CrlyQdg)은 11:45 KST를 지나며 공개 전환됨(목록 게시일 12-19 = 현지 GMT-0500 날짜).
+> 재예약 대기 슬롯: 13:15·14:00·14:45 KST(3·4·5번).
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
