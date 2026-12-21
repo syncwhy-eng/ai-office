@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-21 (익쏘공 샷트레이서 드라이버 드로우 '비거리는 허리를 써야.' 공개 업로드 · 익쏘공 샷트레이서 드라이버 첫 티샷 '가을 마지막 라운드 / 첫 티샷' 공개 업로드 · 익쏘공 정면 스윙 샷트레이서 '레슨 받고 / 정면 스윙' 공개 업로드 · 세모골 소유권 주장 9편 비공개 전환 · 세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드 · 익쏘공 샷트레이서 티샷 미스 '티샷 미스 / 살아있을까?' 공개 업로드)
+최종 갱신: 2026-12-21 (세모골 12-21 19편 예약 업로드 — 15번은 소유권 주장(오디오)으로 비공개 초안 · 익쏘공 샷트레이서 드라이버 드로우 '비거리는 허리를 써야.' 공개 업로드 · 익쏘공 샷트레이서 드라이버 첫 티샷 '가을 마지막 라운드 / 첫 티샷' 공개 업로드 · 익쏘공 정면 스윙 샷트레이서 '레슨 받고 / 정면 스윙' 공개 업로드 · 세모골 소유권 주장 9편 비공개 전환 · 세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드 · 익쏘공 샷트레이서 티샷 미스 '티샷 미스 / 살아있을까?' 공개 업로드)
 
 ---
 
@@ -328,6 +328,41 @@
 > 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 Shorts 목록에서 전문 재대조(17/17 일치, 목록 표시는 줄바꿈이 공백으로 보임). 설명란은 초 단위 편집 설명 없이 출처+해시태그(레슨은 요약 1줄 추가). 원문은 `work/semogol-daily-1220/upload_texts.md`.
 > 시청자층: `아니요, 아동용이 아닙니다`. 일일 업로드 한도 경고 없음. 1번(GZX_CrlyQdg)은 11:45 KST를 지나며 공개 전환됨(목록 게시일 12-19 = 현지 GMT-0500 날짜).
 > 재예약 대기 슬롯: 13:15·14:00·14:45 KST(3·4·5번).
+
+### 2026-12-21 19편 (01~14·16~20번 · 08:45~22:15 KST, 45분 간격 예약 · 15번은 소유권 주장으로 제외)
+
+`handoffs/🚀-세모골-12-21-20편-예약-업로드` 작업(08:13~ KST). 대표님이 `downloads/semogol-1221-thumbnail-review.png` 20편 시트를 검사하고 "업로드 해"(08:12 KST)로 승인 → `work/semogol-daily-1221/upload_texts.md` 원문 그대로 예약했습니다.
+- **15번(`u6aDvkGXUsw`, 비거리 늘리려다 허리만 돌리면 망한다)은 소유권 주장으로 예약 제외** — 12-20 지시("저작권 문제가 있는 세모골 영상은 비공개")에 따라 비공개 초안으로 둠. 상세는 `docs/semogol-copyright-audit.md` 6장.
+- 15번이 빠진 19:15 슬롯은 남은 편을 순차 배정(16→19:15, 17→20:00, 18→20:45, 19→21:30, 20→22:15 KST). 23:00 슬롯은 비움.
+
+| # | 슬롯 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 12-21 08:45 | 최충만 프로, 드로우 구질 | [qOxm02iubOo](https://youtube.com/shorts/qOxm02iubOo) | 0:06 | 공개 (12-21 08:45 전환) | 없음 | @c.m.choe (via @golf_room) `DhIMpJSmYjp` |
+| 02 | 12-21 09:30 | 로리 맥킬로이, 올라간 그대로 | [1xS0kEkBh6Y](https://youtube.com/shorts/1xS0kEkBh6Y) | 0:05 | 예약됨 | 없음 | @shot.tracer (via @golf_room) `DhKDPaPlQ4F` |
+| 03 | 12-21 10:15 | 쌍둥이 프로, 이 궤도 좀 봐 | [nX9gcegxi7M](https://youtube.com/shorts/nX9gcegxi7M) | 0:06 | 예약됨 | 없음 | @twin_golf_players (via @golf_room) `DhK7ojdmdGL` |
+| 04 | 12-21 11:00 | 중학생 김서아, 이 스윙 실화냐 | [67UrU5q_oro](https://youtube.com/shorts/67UrU5q_oro) | 0:05 | 예약됨 | 없음 | @seoah0115 (via @golf_room) `DhKthkOGaor` |
+| 05 | 12-21 11:45 | 맥스 호마, 실내 연습 스윙 | [parhUa3MR1k](https://youtube.com/shorts/parhUa3MR1k) | 0:05 | 예약됨 | 없음 | @maxhoma `Dg2z-N0BAtZ` |
+| 06 | 12-21 12:30 | 로리 매킬로이, 세상에서 가장 긴 채 | [9DFcWvRJ9_8](https://youtube.com/shorts/9DFcWvRJ9_8) | 0:06 | 예약됨 | 없음 | @dpworldtour `DhLe6cvo7_u` |
+| 07 | 12-21 13:15 | 퓨릭 부자, 완벽한 싱크로 | [j7uPgEueSg0](https://youtube.com/shorts/j7uPgEueSg0) | 0:05 | 예약됨 | 없음 | @pgatour `DhI2wG0whuh` |
+| 08 | 12-21 14:00 | 마이클 펠프스, 골프도 금메달감 | [0SNae-0x_ws](https://youtube.com/shorts/0SNae-0x_ws) | 0:07 | 예약됨 | 없음 | @golfoncbs `Dgvn-zSvb0-` |
+| 09 | 12-21 14:45 | 잭 래드포드, 그린 노리고 한 방 | [vRp1tG_rdcw](https://youtube.com/shorts/vRp1tG_rdcw) | 0:06 | 예약됨 | 없음 | @realzacradford `Dg76GOrhz1Z` |
+| 10 | 12-21 15:30 | 브라이슨 디섐보, 1홀 승부 티샷 | [yEHa_uIID9E](https://youtube.com/shorts/yEHa_uIID9E) | 0:05 | 예약됨 | 없음 | @brysondechambeau `DgVpC96COqr` |
+| 11 | 12-21 16:15 | 드라이버 슬라이스? 원인은 이 자세 | [GNmJDJYu4Hc](https://youtube.com/shorts/GNmJDJYu4Hc) | 0:10 | 예약됨 | 없음 | @jinhyeok_golf `DhB13YHBmkV` |
+| 12 | 12-21 17:00 | 160m vs 260m, 때리는 파워의 비밀 | [YNJhzfboKV0](https://youtube.com/shorts/YNJhzfboKV0) | 0:14 | 예약됨 | 없음 | @jinhyeok_golf `DhG4jV2Bry6` |
+| 13 | 12-21 17:45 | 드라이버는 딱 하나만, 헤드를 뒤로 내려라 | [ZVuZOd1wOKI](https://youtube.com/shorts/ZVuZOd1wOKI) | 0:13 | 예약됨 | 없음 | @jinhyeok_golf `Dg_P3svgcvn` |
+| 14 | 12-21 18:30 | 아이언 정확도, 이대로만 따라해라 | [pZ2hF8WVFAs](https://youtube.com/shorts/pZ2hF8WVFAs) | 0:15 | 예약됨 | 없음 | @jinhyeok_golf `DhJkT7BgGW4` |
+| 15 | — | 비거리 늘리려다 허리만 돌리면 망한다 | [u6aDvkGXUsw](https://youtube.com/shorts/u6aDvkGXUsw) | 0:16 | **비공개(초안)** — 예약 제외 | **기타 알림 있음(소유권 주장 · 오디오)** | @jinhyeok_golf `DhETxZzBNa7` |
+| 16 | 12-21 19:15 | 스윙이 급해지는 이유, 시동을 먼저 걸어라 | [FegmwkFuUuI](https://youtube.com/shorts/FegmwkFuUuI) | 0:12 | 예약됨 | 없음 | @kimminjunpro `DhK1PGIRRK0` |
+| 17 | 12-21 20:00 | 드라이버 & 아이언, 휘두르는 구간은 어디? | [lKCXkeBKGcY](https://youtube.com/shorts/lKCXkeBKGcY) | 0:10 | 예약됨 | 없음 | @kimminjunpro `DhDTc6tR3wd` |
+| 18 | 12-21 20:45 | 슬라이스에 비거리까지, 힘 빼지 말고 끝까지 | [roNkzSTjTko](https://youtube.com/shorts/roNkzSTjTko) | 0:13 | 예약됨 | 없음 | @kimminjunpro `Dg-JrISRE-l` |
+| 19 | 12-21 21:30 | 헤드 무게 못 느끼겠다면 힘부터 빼라 | [Jc9RExIb89w](https://youtube.com/shorts/Jc9RExIb89w) | 0:14 | 예약됨 | 없음 | @keunhwa_857 `DhFtrtJvphP` |
+| 20 | 12-21 22:15 | 부드러운 스윙, 스텝으로 만든다 | [eKxG_kajogI](https://youtube.com/shorts/eKxG_kajogI) | 0:11 | 예약됨 | 없음 | @kimminjunpro `Dg2Udu8zCFR` |
+
+> **15번(u6aDvkGXUsw)은 소유권 주장(오디오)으로 예약·공개하지 않고 비공개 초안으로 두었습니다.** 자산 `Man On A Mission` / `Oh The Larceny` · 스튜디오 초기 검토 "동영상 도달범위에 영향을 미치지 않습니다 · 채널에 미치는 영향 없음(저작권 위반 경고 아님)". 업로드 창 "검사가 완료되었습니다. 소유권 주장이 제기된 콘텐츠가 발견되었습니다." → 목록 `기타 알림 있음` · `초안`. 스크린샷 `browser/semogol-1221-15-claim-2026-12-21-085118.png`. 12-20 대표님 지시("저작권 문제가 있는 세모골 영상은 비공개") 적용.
+> 저작권: 01~14·16~20번 19편은 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 예약 · Shorts 목록 `알림` 열 `—`.
+> 예약 시각: 편마다 `시간대`를 `서울(GMT+09:00)`로 다시 설정. 저장 확인 문구(GMT-0500 기준) 12-20 18:45·19:30·20:15·21:00·21:45·22:30·23:15 → 12-21 00:00·00:45·01:30·02:15·03:00·03:45·04:30·05:15·06:00·06:45·07:30·08:15 → KST 12-21 08:45·09:30·10:15·11:00·11:45·12:30·13:15·14:00·14:45·15:30·16:15·17:00·17:45·18:30·19:15·20:00·20:45·21:30·22:15 과 1:1 일치.
+> 제목·설명: 클립보드 붙여넣기(`Control+A`/`Control+V`) 후 저장 텍스트 전문 대조(19/19 일치). 원문은 `work/semogol-daily-1221/upload_texts.md`.
+> 시청자층: `아니요, 아동용이 아닙니다`. 일일 업로드 한도 경고 없음. 1번(qOxm02iubOo)은 08:45 KST를 지나며 공개 전환됨(목록 게시일 12.20 = 현지 GMT-0500 날짜). 16번은 목록에 "동영상 처리가 예상보다 오래 걸리고 있습니다" 표시가 떠 있으나 `예약됨`·알림 `—`. 06번은 붙여넣기 후 Esc로 임시본 저장 → 콘텐츠 → Shorts → 초안 수정으로 이어서 예약.
 
 ### 2026-12-10 ~ 12-11 백필 (스튜디오 Shorts 목록에서 확인)
 
