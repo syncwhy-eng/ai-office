@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-25 (세모골 세로골프 스타일 1224 빌드분 31편 전부 공개 완료 — 12-24 7명 14편 + 12-24~25 나머지 17편(박지현 6·국예인 6·김혜진 2·서유리 2·변혜선 1))
+최종 갱신: 2026-12-25 (세모골 세로골프 스타일 1224 빌드분 31편 전부 공개 완료 — 12-24 7명 14편 + 12-24~25 나머지 17편(박지현 6·국예인 6·김혜진 2·서유리 2·변혜선 1)) / 익쏘공 1224~25 빌드 22편 공개 완료(12-25 01:12~01:56 KST, #1~#22)
 
 ---
 
@@ -562,6 +562,46 @@
 채널: [익쏘공](https://www.youtube.com/channel/UCRJ4Sve6dUHp0DroVNN303A) (YouTube Shorts) · 채널 ID `UCRJ4Sve6dUHp0DroVNN303A`
 규격: 1080×1920 · 30fps · H.264 High · AAC 48kHz · −14 LUFS 내외 · 상단 헤드라인만, 하단 자막 0줄
 대표님 `@iksgolf` 본인 릴스 재가공분입니다. 아래 표가 익쏘공 중복 확인 기준입니다.
+
+### 2026-12-24~25 익쏘공 1224~25 빌드 22편 즉시 공개 (01:12~01:56 KST)
+
+`handoffs/🚀-익쏘공-22편-전체-공개-업로드` 작업. 장효익님 지시 **"다 올려"**(2026-12-25 01:05 KST)에 따라 `work/ikssogong-1224/`에서 12-24~25에 편집·검수해 둔 **22편**(`#1~#19`, `#21`, `#20` 유프로치 모자이크, `#22` 테디밸리 파4 v2)을 익쏘공(`@nanssogong730`)에 예약 없이 **즉시 공개(Public)**로 올렸습니다. 22/22 성공, 한도 차단·소유권 주장 0편.
+
+업로드 순서는 브리프대로 제목 확정분(`#22`, `#20`, `#12`, `#15`, `#18`, `#19`, `#21`, `#14`, `#16`, `#17`, `#9`, `#10`, `#11`, `#13`)을 먼저, `#1~#8`을 이어서 올렸습니다.
+
+| 순서 | # | 제목 | 링크 / ID | 길이 | 공개 시각 (KST) | 저작권 | 원본 파일 |
+|---|---|---|---|---|---|---|---|
+| 1 | #22 | 테디밸리 CC 1번홀 파4 360m 플레이 (보기 +1) | [A5JQRZB5ekM](https://youtube.com/shorts/A5JQRZB5ekM) | 0:18 (17.83초) | 2026-12-25 01:12:18 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-teddyvalley-h1-par4-v2.mp4` |
+| 2 | #20 | 유프로치와 퍼터가 살렸다 | [anWopFMAmYw](https://youtube.com/shorts/anWopFMAmYw) | 0:20 (20.00초) | 2026-12-25 01:15:29 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1225-20-uproach-mosaic-up.mp4` |
+| 3 | #12 | 쌩크 역주행 ㅠㅠ | [rmy62GcQ_Lo](https://youtube.com/shorts/rmy62GcQ_Lo) | 0:07 (6.90초) | 2026-12-25 01:17:12 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-12-shank.mp4` |
+| 4 | #15 | 260미터 원온 , 도전??? | [CfLQdaoHRnI](https://youtube.com/shorts/CfLQdaoHRnI) | 0:08 (7.87초) | 2026-12-25 01:19:06 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-15-water-carry.mp4` |
+| 5 | #18 | 죽엇을까 살았을까 | [gqbQ2NlNesE](https://youtube.com/shorts/gqbQ2NlNesE) | 0:09 (8.60초) | 2026-12-25 01:21:24 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1225-18-dead-or-alive.mp4` |
+| 6 | #19 | 나이스 버디 플레이 | [hkeeoY6_uQc](https://youtube.com/shorts/hkeeoY6_uQc) | 0:15 (15.20초) | 2026-12-25 01:24:06 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1225-19-nice-birdie.mp4` |
+| 7 | #21 | 파3, 퍼터가 살림 | [gD2UsySDwRY](https://youtube.com/shorts/gD2UsySDwRY) | 0:17 (16.70초) | 2026-12-25 01:26:52 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1225-21-par3-putter.mp4` |
+| 8 | #14 | 마지막 홀에 오잘공 | [xMiIaxq_CTI](https://youtube.com/shorts/xMiIaxq_CTI) | 0:05 (4.90초) | 2026-12-25 01:28:44 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-14-ojalgong.mp4` |
+| 9 | #16 | 부드럽게 허리로만 돌리기 | [xelyZ--6ENM](https://youtube.com/shorts/xelyZ--6ENM) | 0:04 (3.73초) | 2026-12-25 01:30:22 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-16-bluesky-driver.mp4` |
+| 10 | #17 | 날씨도좋고 티샷도 좋고 | [G9VrmcQADyU](https://youtube.com/shorts/G9VrmcQADyU) | 0:05 (5.27초) | 2026-12-25 01:32:55 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1225-17-good-weather.mp4` |
+| 11 | #9 | 230미터 나갔을까? | [2JYznYGnaGc](https://youtube.com/shorts/2JYznYGnaGc) | 0:05 (4.93초) | 2026-12-25 01:34:33 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-9-230m.mp4` |
+| 12 | #10 | 아이언 뭐가 문제지 ㅠㅠ | [jfJB4vNrJcs](https://youtube.com/shorts/jfJB4vNrJcs) | 0:05 (5.23초) | 2026-12-25 01:36:13 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-10-iron.mp4` |
+| 13 | #11 | 왼팔로 넣은 퍼터 | [s4Jd7m_-smw](https://youtube.com/shorts/s4Jd7m_-smw) | 0:07 (6.87초) | 2026-12-25 01:38:32 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-11-leftarm-putt.mp4` |
+| 14 | #13 | 양잔디 떼짱맛이지 | [mXTOPrF22AQ](https://youtube.com/shorts/mXTOPrF22AQ) | 0:05 (5.37초) | 2026-12-25 01:40:15 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-13-turf.mp4` |
+| 15 | #1 | 물만 피해라 제발..!! | [79NLMAILKWo](https://youtube.com/shorts/79NLMAILKWo) | 0:05 (5.30초) | 2026-12-25 01:42:30 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-1-IMG_1720.mp4` |
+| 16 | #2 | 이 맛에 겨울 골프 치지ㅋㅋ | [zCp0RxA108E](https://youtube.com/shorts/zCp0RxA108E) | 0:05 (5.17초) | 2026-12-25 01:44:46 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-2-IMG_1730.mp4` |
+| 17 | #3 | 드디어 감 잡았다..!! | [IsfWIB3_McY](https://youtube.com/shorts/IsfWIB3_McY) | 0:05 (5.03초) | 2026-12-25 01:46:19 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-3-IMG_1714.mp4` |
+| 18 | #4 | 오늘 티샷 좀 되는데?ㅋㅋ | [UW-I2AU6jLk](https://youtube.com/shorts/UW-I2AU6jLk) | 0:05 (5.20초) | 2026-12-25 01:47:57 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-4-IMG_1722.mp4` |
+| 19 | #5 | 구름 뚫고 굿샷!! | [lC-69wE2hhI](https://youtube.com/shorts/lC-69wE2hhI) | 0:05 (5.33초) | 2026-12-25 01:49:57 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-5-IMG_1715.mp4` |
+| 20 | #6 | 벙커만 넘겨줘 제발..!! | [XfkE5d2kVk8](https://youtube.com/shorts/XfkE5d2kVk8) | 0:05 (5.20초) | 2026-12-25 01:52:28 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-6-IMG_1734.mp4` |
+| 21 | #7 | 아 힘 좀 빼고 치자.. | [zGfSm3DcUAY](https://youtube.com/shorts/zGfSm3DcUAY) | 0:06 (6.03초) | 2026-12-25 01:54:13 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-7-IMG_1728.mp4` |
+| 22 | #8 | 겨울 제주에서 원 없이 쳤다..!! | [LFwjeNDQCKI](https://youtube.com/shorts/LFwjeNDQCKI) | 0:10 (9.80초) | 2026-12-25 01:56:40 | 없음 (업로드 검사 "검사가 완료되었습니다. 발견된 문제가 없습니다.") | `downloads/ikssogong-1224-8-jeju.mp4` |
+
+- 제목: `#9~#22`는 대표님이 지정·확정한 문구를 그대로 사용. `#1~#8`은 대표님이 요청한 "감정 넣은 제목"(골갑·나쁜스윙 스타일의 짧고 담백한 감정 훅)으로 새로 작성 — #1 `물만 피해라 제발..!!`, #2 `이 맛에 겨울 골프 치지ㅋㅋ`, #3 `드디어 감 잡았다..!!`, #4 `오늘 티샷 좀 되는데?ㅋㅋ`, #5 `구름 뚫고 굿샷!!`, #6 `벙커만 넘겨줘 제발..!!`, #7 `아 힘 좀 빼고 치자..`, #8 `겨울 제주에서 원 없이 쳤다..!!` (`~가 다르다`·`어느새 크리스마스` 미사용).
+- 설명란: 짧은 한 줄 + `#골프 #골프스윙 #아마추어골프 #익쏘공 #Shorts` (초 단위 편집 설명 없음). 22편 모두 공개 페이지 `<title>`·`shortDescription` 문자 단위 대조 22/22 일치, 비로그인 oEmbed HTTP 200(작성자 `익쏘공` `@nanssogong730`) 22/22.
+- 시청자층: 22편 모두 `아니요, 아동용이 아닙니다`. 공개 상태: 22편 모두 `공개`, Shorts 목록 알림 열 `—`(알림 없음). 업로드 창 저작권 검사 22편 모두 `검사가 완료되었습니다. 발견된 문제가 없습니다.` — 소유권 주장 0편, 비공개 전환·BGM 교체 없음.
+- `#20 유프로치와 퍼터가 살렸다`: 원본 `downloads/ikssogong-1225-20-uproach-mosaic.mp4`(53.79MB, crf15)가 브라우저 업로드 25MiB 제한을 넘어 **`-crf 22 -preset slow`로 재인코딩**(1080×1920·30fps·H.264 High 4.2·AAC 192k 48kHz·−14.01 LUFS·22,290,614 bytes=22.29MB)한 `downloads/ikssogong-1225-20-uproach-mosaic-up.mp4`를 업로드(원본은 그대로 유지). crf19=32.3MB·crf21=25.3MB로 초과해 crf22로 맞췄습니다.
+- `#22`(테디밸리 CC 1번홀 파4 360m 플레이 (보기 +1), 17.83초)는 `downloads/ikssogong-teddyvalley-h1-par4-v2.mp4`(16.42MB), `#19`·`#21`은 원본 편집본 그대로(3샷 시퀀스), `#1~#7`은 본스윙 1샷 정밀 컷, `#8`은 제주 라운드 멀티컷 9.8초.
+- 제목·설명은 클립보드 붙여넣기(`Control+v`) 후 화면 값 대조 → 게시 후 공개 페이지에서 전문 대조 완료.
+- 검증 기록: `work/ikssogong-1224/upload_texts.json` · `publish_progress.json` · `public_verify.json`(oEmbed) · `public_verify_pages.json`(공개 페이지 제목·설명) · `upload_result.json`. 최종 목록 스크린샷 `browser/ikssogong-1225-done-2026-12-25-015644.png`(상단 14편 `공개`·알림 `—`).
+
 
 ### 2026-12-20 샷트레이서 드라이버 페이드 '코스따라 / 페이드' (2026-12-21 00:11 KST 공개)
 
