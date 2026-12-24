@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-23 (세모골 세로골프 스타일 4편(1223b: 김가현·고수진·이미지 3편 공개 · 권이재 보류) 즉시 공개 업로드 · 세모골 세로골프 스타일 테스트 3편(고신원·윤이진·김동휘) 즉시 공개 업로드 · 세모골 여자 프로 스윙 7편(공나연·오세희·박다온) 즉시 공개 업로드 · 세모골 12-22 18편 예약 업로드 — 12·13번은 소유권 주장(오디오)으로 비공개 초안 · 세모골 12-21 19편 예약 업로드 — 15번은 소유권 주장(오디오)으로 비공개 초안 · 익쏘공 샷트레이서 드라이버 드로우 '비거리는 허리를 써야.' 공개 업로드 · 익쏘공 샷트레이서 드라이버 첫 티샷 '가을 마지막 라운드 / 첫 티샷' 공개 업로드 · 익쏘공 정면 스윙 샷트레이서 '레슨 받고 / 정면 스윙' 공개 업로드 · 세모골 소유권 주장 9편 비공개 전환 · 세모골 12-20 17편 예약 업로드 — 3·4·5번은 대표님 문구 수정 지시로 보류 · 익쏘공 IMG_1101 1안 '비 오는 날 / 제주 라운드' 공개 업로드 · 익쏘공 샷트레이서 티샷 미스 '티샷 미스 / 살아있을까?' 공개 업로드)
+최종 갱신: 2026-12-24 (세모골 세로골프 스타일 7명 14편 즉시 공개 업로드 — 권이재 `@yiizaee`·추예린 `@yerinnn_15` 2편·김혜진 `@xzixny`·서유리 `@yurigolfer`·변혜선 `@hye_seon_e`·박지현 `@gzz.ee` 4편·국예인 `@yiiii_k` 4편 ·)
 
 ---
 
@@ -418,6 +418,36 @@
 > 시청자층: `아니요, 아동용이 아닙니다`. 일일 업로드 한도 경고 없음.
 > 01·02는 업로드 창에서 검사 완료 후 바로 게시. 03~07은 검사에 수 분이 걸려 임시본(비공개 초안)으로 저장 → 검사 완료 확인 후 `초안 수정` → `공개` → `게시`.
 > 최종 목록 스크린샷: `browser/semogol-pros-1222-done-2026-12-22-231547.png` (`work/semogol-pros-1222/qa/semogol-pros-1222-done.png`에 보관). 결과 JSON: `work/semogol-pros-1222/upload_result.json`.
+
+### 2026-12-24 세로골프 스타일 7명 14편 즉시 공개 (23:06~23:39 KST) — 권이재·추예린·김혜진·서유리·변혜선·박지현·국예인
+
+`handoffs/⛳️-권이재-프로-yiizaee-세로골프-스타일-업로드` 작업(22:34~23:45 KST). 대표님이 **권이재 프로 `@yiizaee`** 핸들을 알려주시고 이어 **추예린 `@yerinnn_15`·김혜진 `@xzixny`·서유리 `@yurigolfer`·박지현 `@gzz.ee`·변혜선 `@hye_seon_e`·국예인 `@yiiii_k`**까지 7명을 세로골프(`@serogolf`) 스타일로 지시하셨습니다(장지원 프로는 핸들 미확정으로 보류 뒤 "장지원 생략하고" 지시). 이어 **"박지현프로,국예인프로꺼 많이 만들어"** 지시에 따라 **박지현 4편·국예인 4편·추예린 2편·나머지 4명 각 1편 = 14편**을 예약 없이 **즉시 공개(Public)** 업로드했습니다. 문구 원문 `work/semogol-serotest-1224/pieces.json`·`upload_texts.json`, 결과 `work/semogol-serotest-1224/upload_result.json`.
+
+**세로골프 스타일**: 상단 헤드라인·검정 띠·하단 자막 0줄, 9:16 꽉 찬 생(raw) 스윙 화면 그대로. 1080×1920·30fps·H.264 High·yuv420p·`-crf 15 -preset slow`·lanczos+unsharp·AAC 48kHz 192k stereo·−14 LUFS 내외. **원본 오디오 유지** — 14편 모두 업로드 창 저작권 검사 "발견된 문제가 없습니다" 확인.
+
+| # | 공개 시각 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 23:06 | 바람 뚫고 날아가는 시원한 드라이버 스윙!!🔥🔥 권이재 프로. Instagram@yiizaee | [J56iWgHq2z4](https://youtube.com/shorts/J56iWgHq2z4) | 0:07 | 공개 | 없음 | @yiizaee `DcNi6KGgrXF` |
+| 02 | 23:08 | 하늘 아래 시원하게 뻗은 드라이버 스윙!!🔥🔥 추예린 프로. Instagram@yerinnn_15 | [Mc5yB34Wcgo](https://youtube.com/shorts/Mc5yB34Wcgo) | 0:07 | 공개 | 없음 | @yerinnn_15 `DfUnijKyzp7` |
+| 03 | 23:11 | 필드 위에서 터진 묵직한 드라이버 스윙!!🔥🔥 추예린 프로. Instagram@yerinnn_15 | [5eWYIK9lw3s](https://youtube.com/shorts/5eWYIK9lw3s) | 0:06 | 공개 | 없음 | @yerinnn_15 `DfmsaA9yzCi` |
+| 04 | 23:14 | 밤 공기도 가르는 시원한 드라이버 스윙!!🔥🔥 김혜진 프로. Instagram@xzixny | [J8vG9sC2Dic](https://youtube.com/shorts/J8vG9sC2Dic) | 0:11 | 공개 | 없음 | @xzixny `Dg37DWNM5Fa` |
+| 05 | 23:17 | 물 흐르듯 깔끔한 스윙 업데이트!!🔥🔥 서유리 프로. Instagram@yurigolfer | [b6QJTf96i6A](https://youtube.com/shorts/b6QJTf96i6A) | 0:06 | 공개 | 없음 | @yurigolfer `Dcu3rwiJGD9` |
+| 06 | 23:19 | 시원한 하늘 아래 깔끔하게 뻗은 스윙!!🔥🔥 변혜선 프로. Instagram@hye_seon_e | [eh79w2muMh8](https://youtube.com/shorts/eh79w2muMh8) | 0:07 | 공개 | 없음 | @hye_seon_e `DahGGgDBrTb` |
+| 07 | 23:22 | 시원한 야간 연습 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [7JmLUdTiCZg](https://youtube.com/shorts/7JmLUdTiCZg) | 0:08 | 공개 | 없음 | @gzz.ee `DEF6tcuzq1q` |
+| 08 | 23:24 | 집중력 제대로! 실내에서 터진 시원한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [D-RWPxGKIXA](https://youtube.com/shorts/D-RWPxGKIXA) | 0:08 | 공개 | 없음 | @yiiii_k `DVsvU0CkcxW` |
+| 09 | 23:27 | 무지개 언덕에서 날린 시원한 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [Zi0WvdMxtCg](https://youtube.com/shorts/Zi0WvdMxtCg) | 0:08 | 공개 | 없음 | @gzz.ee `DckbVPiN_BB` |
+| 10 | 23:29 | 임팩트가 달라진다! 시원한 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [_afGLQmcvjQ](https://youtube.com/shorts/_afGLQmcvjQ) | 0:07 | 공개 | 없음 | @gzz.ee `DD3VatJTG9c` |
+| 11 | 23:31 | 밤 필드에서 핀에 척 붙인 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [IxPy78F-sXg](https://youtube.com/shorts/IxPy78F-sXg) | 0:11 | 공개 | 없음 | @gzz.ee `DRZT_LXk9V0` |
+| 12 | 23:34 | 더위 따위 날려버리는 시원한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [9GcQG07wjFM](https://youtube.com/shorts/9GcQG07wjFM) | 0:07 | 공개 | 없음 | @yiiii_k `DbvD_qlvK8I` |
+| 13 | 23:36 | 오랜만에 잡은 클럽, 기대 이상의 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [cngj57mByQM](https://youtube.com/shorts/cngj57mByQM) | 0:10 | 공개 | 없음 | @yiiii_k `DUA_u7PEVFs` |
+| 14 | 23:39 | 웃다가도 공 치면 정색! 프로의 진지한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [NnIt7BQTBME](https://youtube.com/shorts/NnIt7BQTBME) | 0:12 | 공개 | 없음 | @yiiii_k `De4MJXjPInn` |
+
+> 계정 확인(로그인 없는 `/embed/` 프로필): 권이재 `@yiizaee` full_name 권이재 YIJAE KWON·3,548명 · 추예린 `@yerinnn_15` full_name 추예린·6,121명 · 김혜진 `@xzixny` full_name 김혜진 zzinny pro 🩰🥨·12,783명 · 서유리 `@yurigolfer` full_name 서유리프로 / 개인레슨 • 필드레슨·8,249명 · 박지현 `@gzz.ee` full_name 박지현·15,641명 · 변혜선 `@hye_seon_e` full_name 변혜선 프로 | 골프 레슨 hye seon Byeon🌱·60,760명 · 국예인 `@yiiii_k` full_name 국예인 프로·39,509명. `uploaded-shorts.md` 중복 0건. 모음·멀티컷·광고 태그·과도한 자막/워터마크·2인 영상 제외한 단독 스윙만 선정(박지현·국예인은 확보되는 만큼).
+> 저작권: 14편 모두 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 게시 · Shorts 목록 `알림` 열 `—`(소유권 주장 없음).
+> 제목·설명: 한글 IME 입력 중 3편 설명에서 글자 누락이 확인돼(추예린 `#골프`→`#프`, 국예인 `프로의`→`프의`, 국예인 `장난스럽다가도`→`장난럽다가도`) 편집 페이지에서 수정·재저장. 이후 편집 페이지 재로딩 및 비로그인 공개 페이지 `shortDescription` 전문 대조 **14/14 일치**. 설명란 형식: 한 줄 소개 + `영상 출처: ○○ 프로(@핸들) https://www.instagram.com/reel/{코드}/` + `#골프 #골프스윙 #○○프로 #Shorts`.
+> 시청자층: `아니요, 아동용이 아닙니다`. 비로그인 oEmbed 14편 모두 HTTP 200(제목·채널명 `세모골`). 일일 업로드 한도 경고 없음.
+> 추가 빌드본 17편(박지현 6편·국예인 6편·김혜진 2편·서유리 2편·변혜선 1편)은 `downloads/semogol-serotest-1224-*.mp4`로 완성해 두었으나 이번 run에서는 14편 게시로 마침(미게시 파일은 그대로 보관).
+> 최종 목록 스크린샷: `browser/semogol-serotest-1224-done-zoom-2026-12-24-234240.png` (`work/semogol-serotest-1224/qa/semogol-serotest-1224-done.png`에 보관). 결과 JSON: `work/semogol-serotest-1224/upload_result.json`.
 
 ### 2026-12-23 세로골프 스타일 4편(1223b) — 김가현·고수진·이미지 3편 즉시 공개 (23:48~23:54 KST) · 권이재 보류
 
