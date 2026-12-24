@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-24 (세모골 세로골프 스타일 7명 14편 즉시 공개 업로드 — 권이재 `@yiizaee`·추예린 `@yerinnn_15` 2편·김혜진 `@xzixny`·서유리 `@yurigolfer`·변혜선 `@hye_seon_e`·박지현 `@gzz.ee` 4편·국예인 `@yiiii_k` 4편 ·)
+최종 갱신: 2026-12-25 (세모골 세로골프 스타일 1224 빌드분 31편 전부 공개 완료 — 12-24 7명 14편 + 12-24~25 나머지 17편(박지현 6·국예인 6·김혜진 2·서유리 2·변혜선 1))
 
 ---
 
@@ -448,6 +448,36 @@
 > 시청자층: `아니요, 아동용이 아닙니다`. 비로그인 oEmbed 14편 모두 HTTP 200(제목·채널명 `세모골`). 일일 업로드 한도 경고 없음.
 > 추가 빌드본 17편(박지현 6편·국예인 6편·김혜진 2편·서유리 2편·변혜선 1편)은 `downloads/semogol-serotest-1224-*.mp4`로 완성해 두었으나 이번 run에서는 14편 게시로 마침(미게시 파일은 그대로 보관).
 > 최종 목록 스크린샷: `browser/semogol-serotest-1224-done-zoom-2026-12-24-234240.png` (`work/semogol-serotest-1224/qa/semogol-serotest-1224-done.png`에 보관). 결과 JSON: `work/semogol-serotest-1224/upload_result.json`.
+
+### 2026-12-24~25 세로골프 스타일 나머지 17편 즉시 공개 (23:47~00:26 KST) — 박지현·국예인·김혜진·서유리·변혜선
+
+`handoffs/🚀-세모골-세로골프-스타일-나머지-17편-공개-업로드` 작업(23:44~00:30 KST). 대표님 **"다 올려"**(2026-12-24 23:44 KST) 지시에 따라, 위 14편 뒤에 빌드만 끝나 있던 **미게시 17편**(박지현 `parkjihyun-5..10` 6편 · 국예인 `gukyein-5..10` 6편 · 김혜진 `kimhyejin-2..3` 2편 · 서유리 `seoyuri-2..3` 2편 · 변혜선 `byeonhyeseon-2` 1편)을 예약 없이 **즉시 공개(Public)** 업로드했습니다. 이로써 1224 세로골프 빌드분 31편 전부 게시 완료(`upload_texts.json` `uploaded_count` 31).
+
+**규격**: 위 14편과 동일(세로골프 `@serogolf` 스타일 · 상단 헤드라인·검정 띠·하단 자막 0줄 · 9:16 생 화면 · 1080×1920·30fps·H.264 High·AAC 48kHz·−14 LUFS 내외 · 원본 오디오 유지). 단 **kimhyejin-2(27.5MB)·gukyein-6(27.1MB)** 두 편은 브라우저 업로드 도구의 25 MiB 제한에 걸려 `-crf 18 -preset slow`로 재인코딩(18.4MB·18.2MB) 후 업로드 — 원본 crf15 파일은 `work/semogol-serotest-1224/build/<key>/orig-crf15.mp4`에 보관.
+
+| # | 공개 시각 (KST) | 제목 | 링크 / ID | 길이 | 상태 | 저작권 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 01 | 12-24 23:47 | 파란 하늘 아래 경쾌하게 날린 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [-ZliyY1oSNk](https://youtube.com/shorts/-ZliyY1oSNk) | 0:07 | 공개 | 없음 | @gzz.ee `DZZCNxdNNwI` |
+| 02 | 12-24 23:49 | 짧고 굵은 한 방! 시원한 아이언 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [Ig361yJmOpc](https://youtube.com/shorts/Ig361yJmOpc) | 0:04 | 공개 | 없음 | @gzz.ee `DWY7iW8jUqn` |
+| 03 | 12-24 23:52 | 버디 부르는 시원한 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [zpuR2q-xOOg](https://youtube.com/shorts/zpuR2q-xOOg) | 0:06 | 공개 | 없음 | @gzz.ee `DXwCh41tExs` |
+| 04 | 12-24 23:54 | 페이드가 너무 좋아! 만족스러운 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [2MdrNzIUx7U](https://youtube.com/shorts/2MdrNzIUx7U) | 0:07 | 공개 | 없음 | @gzz.ee `DMfa0aHTmjj` |
+| 05 | 12-24 23:58 | 내 꿈은 300m! 아이언 스윙도 시원하다!!🔥🔥 김혜진 프로. Instagram@xzixny | [WFeAnXg8r88](https://youtube.com/shorts/WFeAnXg8r88) | 0:09 | 공개 | 없음 | @xzixny `DHkxJS7zL1a` |
+| 06 | 12-24 23:59 | 골프가 이렇게 즐거울 수 있다니! 시원한 드라이버 스윙!!🔥🔥 김혜진 프로. Instagram@xzixny | [aiWTqaxlGAE](https://youtube.com/shorts/aiWTqaxlGAE) | 0:05 | 공개 | 없음 | @xzixny `DFcX07aTf7z` |
+| 07 | 12-25 00:02 | 구름 낀 하늘 아래 힘차게 날린 스윙!!🔥🔥 서유리 프로. Instagram@yurigolfer | [oKQvfes9C_s](https://youtube.com/shorts/oKQvfes9C_s) | 0:09 | 공개 | 없음 | @yurigolfer `Dc7msygApB7` |
+| 08 | 12-25 00:05 | 7번 아이언으로 그려낸 깔끔한 스윙!!🔥🔥 서유리 프로. Instagram@yurigolfer | [s3N3s19CfMc](https://youtube.com/shorts/s3N3s19CfMc) | 0:09 | 공개 | 없음 | @yurigolfer `DVbF5DZAC73` |
+| 09 | 12-25 00:07 | 아이언이 척 붙는 시원한 스윙!!🔥🔥 변혜선 프로. Instagram@hye_seon_e | [b_G02o7Bkd0](https://youtube.com/shorts/b_G02o7Bkd0) | 0:04 | 공개 | 없음 | @hye_seon_e `DRRdjnXEjnd` |
+| 10 | 12-25 00:08 | 가을 필드에서 완성한 깔끔한 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [jsQC5RZWRTo](https://youtube.com/shorts/jsQC5RZWRTo) | 0:04 | 공개 | 없음 | @gzz.ee `DPi3Ob8E56N` |
+| 11 | 12-25 00:10 | 남서울 필드에서 시원하게 날린 스윙!!🔥🔥 박지현 프로. Instagram@gzz.ee | [Z1GJn1vqFTM](https://youtube.com/shorts/Z1GJn1vqFTM) | 0:06 | 공개 | 없음 | @gzz.ee `DIgQS1OTWw8` |
+| 12 | 12-25 00:13 | 여름 필드의 여유, 시원하게 날린 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [geBM_ygimeo](https://youtube.com/shorts/geBM_ygimeo) | 0:07 | 공개 | 없음 | @yiiii_k `DSXK7f6EYW8` |
+| 13 | 12-25 00:16 | 이 정도 더위쯤이야! 시원한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [XL83Oy9tl5g](https://youtube.com/shorts/XL83Oy9tl5g) | 0:08 | 공개 | 없음 | @yiiii_k `DMmJBV0T_Pq` |
+| 14 | 12-25 00:18 | 파란 하늘 아래 뻗어나간 드라이버 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [VF3v1BSUwE4](https://youtube.com/shorts/VF3v1BSUwE4) | 0:12 | 공개 | 없음 | @yiiii_k `DcoFJy1PF4U` |
+| 15 | 12-25 00:20 | 긴바지 입기 전의 그 날, 시원한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [dPb_iaZAVNw](https://youtube.com/shorts/dPb_iaZAVNw) | 0:10 | 공개 | 없음 | @yiiii_k `DY9t2wRPiTA` |
+| 16 | 12-25 00:23 | 핑크뮬리보다 예쁜 스윙 폼!!🔥🔥 국예인 프로. Instagram@yiiii_k | [bKWum7aUB40](https://youtube.com/shorts/bKWum7aUB40) | 0:07 | 공개 | 없음 | @yiiii_k `DQJoPclERv-` |
+| 17 | 12-25 00:26 | 슥 들어서 팡! 짧고 시원한 스윙!!🔥🔥 국예인 프로. Instagram@yiiii_k | [gBqXGL5JTns](https://youtube.com/shorts/gBqXGL5JTns) | 0:04 | 공개 | 없음 | @yiiii_k `DIx7qfhT-j7` |
+
+> 저작권: 17편 모두 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 게시 · Shorts 목록 `알림` 열 17편 모두 `—`(소유권 주장 없음). 일일 업로드 한도 경고 없음(14편+17편 = 같은 날 31편 게시).
+> 제목·설명: 클립보드 붙여넣기(`Control+a`→`Control+v`) 후 편집기 내용 대조, 게시 후 **비로그인 공개 페이지 `<title>` 및 `shortDescription` 전문 대조 17/17 일치**. 시청자층 `아니요, 아동용이 아닙니다`. 비로그인 oEmbed 17편 모두 HTTP 200(제목·채널명 `세모골`).
+> 최종 목록 스크린샷: `browser/semogol-serotest-1224b-done-2026-12-25-002622.png` (`work/semogol-serotest-1224/qa/semogol-serotest-1224b-done.png`에 보관). 결과 JSON: `work/semogol-serotest-1224/upload_result.json`·`public_verify.json`.
 
 ### 2026-12-23 세로골프 스타일 4편(1223b) — 김가현·고수진·이미지 3편 즉시 공개 (23:48~23:54 KST) · 권이재 보류
 
