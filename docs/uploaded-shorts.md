@@ -4,7 +4,7 @@
 형식: 9:16 · 1080×1920 · 20초 이내
 **원본은 이 파일입니다.** 새 소재를 고르기 전에 여기서 겹치는지 확인합니다.
 
-최종 갱신: 2026-12-25 (세모골 세로골프 스타일 1224 빌드분 31편 전부 공개 완료 — 12-24 7명 14편 + 12-24~25 나머지 17편(박지현 6·국예인 6·김혜진 2·서유리 2·변혜선 1)) / 익쏘공 1224~25 빌드 22편 공개 완료(12-25 01:12~01:56 KST, #1~#22)
+최종 갱신: 2026-12-25 (세모골 세로골프 스타일 1224 빌드분 31편 전부 공개 완료 — 12-24 7명 14편 + 12-24~25 나머지 17편(박지현 6·국예인 6·김혜진 2·서유리 2·변혜선 1)) / 익쏘공 1224~25 빌드 22편 공개 완료(12-25 01:12~01:56 KST, #1~#22) / 세모골 12-25 세로골프 스타일 10편(8명 + 문서율 2편) 예약 업로드 완료(12-25 10:00~12-26 11:00 KST, 45분 간격·문서율 2편은 12-26 09:00·11:00)
 
 ---
 
@@ -478,6 +478,32 @@
 > 저작권: 17편 모두 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 후 게시 · Shorts 목록 `알림` 열 17편 모두 `—`(소유권 주장 없음). 일일 업로드 한도 경고 없음(14편+17편 = 같은 날 31편 게시).
 > 제목·설명: 클립보드 붙여넣기(`Control+a`→`Control+v`) 후 편집기 내용 대조, 게시 후 **비로그인 공개 페이지 `<title>` 및 `shortDescription` 전문 대조 17/17 일치**. 시청자층 `아니요, 아동용이 아닙니다`. 비로그인 oEmbed 17편 모두 HTTP 200(제목·채널명 `세모골`).
 > 최종 목록 스크린샷: `browser/semogol-serotest-1224b-done-2026-12-25-002622.png` (`work/semogol-serotest-1224/qa/semogol-serotest-1224b-done.png`에 보관). 결과 JSON: `work/semogol-serotest-1224/upload_result.json`·`public_verify.json`.
+
+### 2026-12-25 세로골프 스타일 10편 예약 업로드 (12-25 10:00 ~ 12-26 11:00 KST — 유효주·이혜정·허윤나·마수란·황유민·김다은·김세진·류혜인 + 문서율 2편)
+
+`handoffs/🚀-세모골-12-25-세로골프-8편-예약-업로드` 작업(10:09~12:16 KST). 장효익님 승인 **"오케이"**(2026-12-25 09:44 KST 이후)로 세로골프 스타일 신규 8편을 **예약(Schedule)** 업로드하고, 같은 날 추가 지시 **"문서율 프로도 넣어"**로 문서율 프로(`@m_vv_y`) 2편(`work/semogol-sero-1225/moonseoyul.json`)을 이어 붙여 총 **10편**이 되었습니다. 문구 원문은 `work/semogol-sero-1225/upload_texts.json`·`moonseoyul.json`.
+
+**규격**: 세로골프(`@serogolf`) 스타일 — 상단 헤드라인·검정 띠·하단 자막 0줄 · 9:16 생(raw) 화면 · 1080×1920·30fps·H.264 High·AAC 48kHz 스테레오·−14 LUFS 내외 · **원본 오디오 유지**. 문서율 1번(드라이버)은 원본 좌중단 `ANANTI` 정지 워터마크 delogo 처리.
+
+| # | 예약 시각 (KST) | 제목 | 링크 / ID | 길이 | 상태 (12-25 12:15 KST 확인) | 알림 | 원본 |
+|---|---|---|---|---|---|---|---|
+| 1 | 12-25 10:00 | 맑은 하늘 아래 시원하게 뻗은 롱아이언 스윙!!🔥🔥 유효주 프로. Instagram@hyo_jjulu_97 | [CSq6XjQ1pic](https://youtube.com/shorts/CSq6XjQ1pic) | 0:11 (10.13s) | 공개 (10:00 전환) | — | @hyo_jjulu_97 `DdaxCn-T65t` |
+| 2 | 12-25 11:45 | 가을 단풍보다 화려한 필드 스윙!!🔥🔥 이혜정 프로. Instagram@bloom._ng | [sKr8_gUozd8](https://youtube.com/shorts/sKr8_gUozd8) | 0:06 (5.7s) | 공개 (11:45 전환 · 조회 1) | — | @bloom._ng `Df0hK_ZxJpV` |
+| 3 | 12-25 13:30 | 빗속에서도 흔들림 없이 시원한 스윙!!🔥🔥 허윤나 프로. Instagram@yoon_na98 | [inTJ3CLP-DA](https://youtube.com/shorts/inTJ3CLP-DA) | 0:20 (19.27s) | 예약됨 | — | @yoon_na98 `DhAPJE5CmTp` |
+| 4 | 12-25 15:15 | 스크린 앞에서도 묵직하게 터지는 스윙!!🔥🔥 마수란 프로. Instagram@mapro_golf | [TqllPFYGtxk](https://youtube.com/shorts/TqllPFYGtxk) | 0:09 (8.7s) | 예약됨 | — | @mapro_golf `De08bgHTvk4` |
+| 5 | 12-25 17:00 | 플로리다 햇살 아래 날아오르는 드라이버 스윙!!🔥🔥 황유민 프로. Instagram@___uuuuuuuu_m | [tHu3e6bsMss](https://youtube.com/shorts/tHu3e6bsMss) | 0:08 (7.2s) | 예약됨 | — | @___uuuuuuuu_m `DftDUqMR-wp` |
+| 6 | 12-25 18:45 | 가을 필드의 황금빛 스윙!!🔥🔥 김다은 프로. Instagram@golf_dan2 | [jKugNbzeiL8](https://youtube.com/shorts/jKugNbzeiL8) | 0:08 (7.17s) | 예약됨 | — | @golf_dan2 `Df1hpJ6SZJd` |
+| 7 | 12-25 20:30 | 백스윙 끝을 묻는 시원한 한 방!!🔥🔥 김세진 프로. Instagram@genie__golf | [HlnhyFQBPaU](https://youtube.com/shorts/HlnhyFQBPaU) | 0:07 (6.7s) | 예약됨 | — | @genie__golf `Dgez64uR8gq` |
+| 8 | 12-25 22:15 | 하늘로 뻗은 시원한 오방샷!!🔥🔥 류혜인 프로. Instagram@hyen_rrr | [oHhjTozKp-g](https://youtube.com/shorts/oHhjTozKp-g) | 0:07 (6.03s) | 예약됨 | — | @hyen_rrr `DgkKPLpRRo3` |
+| 9 | 12-26 09:00 | 가을 소나무 아래 시원하게 뻗은 드라이버 스윙!!🔥🔥 문서율 프로. Instagram@m_vv_y | [lysS5_0OgSA](https://youtube.com/shorts/lysS5_0OgSA) | 0:08 (7.4s) | 예약됨 | — | @m_vv_y `DhRHcO5NG4P` |
+| 10 | 12-26 11:00 | 파란 하늘 아래 시원하게 날린 아이언샷!!🔥🔥 문서율 프로. Instagram@m_vv_y | [2hFVblA-ScY](https://youtube.com/shorts/2hFVblA-ScY) | 0:09 (8.37s) | 예약됨 | — | @m_vv_y `DhOsE06SKHj` |
+
+> 저작권: 10편 모두 업로드 창 "검사가 완료되었습니다. 발견된 문제가 없습니다." 확인 · Shorts 목록 `알림` 열 10편 모두 `—` · 10번은 `소유권 주장` 탭 "동영상에서 소유권 주장이 발견되지 않았습니다 / 동영상에서 저작권 보호 콘텐츠가 발견되지 않았습니다." 확인. BGM 교체 없음.
+> 제목·설명: 클립보드 붙여넣기(`Control+A`→`Control+V`) 후 문자 단위 대조. 10번은 편집 페이지 재확인으로 제목 50자·설명 129자 원문 그대로 일치(붙여넣기 직후 편집기 카운트 130/5000 = 원문 129자 + 문단 끝 줄바꿈 1자) 확인. 설명란 형식: 한 줄 소개 + `영상 출처: ○○ 프로(@핸들) https://www.instagram.com/reel/{코드}/` + `#골프 #골프스윙 #○○프로 #Shorts`, 초 단위 편집 설명 없음.
+> 시청자층: `아니요, 아동용이 아닙니다`(10번 편집 페이지 "이 동영상이 아동용이 아니라고 설정됨" 확인).
+> 예약 다이얼로그 시간대는 **서울(GMT+09:00)**로 선택(스튜디오 브라우저 현지 시간대는 GMT-0500 EST). Studio 표시는 EST 기준으로 1~10번이 12-24 20:00 ~ 12-25 21:00로 보임.
+> 10번 문서율 아이언샷은 11:55경 앱 사용량 한도(usage credits used up)로 중단 → 12:10 KST 리셋 티켓 복구 후 새 브라우저 세션에서 이어서 예약 완료.
+> 최종 목록 스크린샷: `browser/semogol-sero-1225-done-2026-12-25-121548.png`. 결과 JSON: `work/semogol-sero-1225/upload_result.json`·`upload_progress.json`.
 
 ### 2026-12-23 세로골프 스타일 4편(1223b) — 김가현·고수진·이미지 3편 즉시 공개 (23:48~23:54 KST) · 권이재 보류
 
