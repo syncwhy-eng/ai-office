@@ -515,7 +515,7 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | 최서윤 | 12-30 09:04 | 볼스 69.6m/s, 비거리 256m 믿으시겠어요?🤔 최서윤 프로. Instagram@sychoi_golf | [KB_uPLgPhig](https://youtube.com/shorts/KB_uPLgPhig) | 0:13 (13.0s) | 공개 | — | @sychoi_golf `DgMMPWVy_IE` |
 | 2 | 이지홍 | 12-30 09:07 | 밤 티박스에서 이 스윙은 좀 과하죠!!🌌💥 이지홍 프로. Instagram@pro_hong_e | [NC0CSL4h95M](https://youtube.com/shorts/NC0CSL4h95M) | 0:07 (6.67s) | 공개 | — | @pro_hong_e `DhhtGn4zp9H` |
-| 3 | 서유리 | 12-30 09:09 | 겨울 햇살 3번 우드, 탄도가 예술이네요!!🔥 서유리 프로. Instagram@yurigolfer | [ZYefXu2EbR0](https://youtube.com/shorts/ZYefXu2EbR0) | 0:12 (12.0s) | 공개 | — | @yurigolfer `DhhoL6agfrH` |
+| 3 | 서유리 | 12-30 09:09 | 겨울 햇살 3번 우드, 탄도가 예술이네요!!🔥 서유리 프로. Instagram@yurigolfer | [ZYefXu2EbR0](https://youtube.com/shorts/ZYefXu2EbR0) | 0:13 (12.0s · 스튜디오 표기 0:13) | 공개 | — | @yurigolfer `DhhoL6agfrH` |
 | 4 | 문서율 | 12-30 09:12 | 뒤에서 본 느린 드라이버, 릴리스 순간이 여기인가요?🤔 문서율 프로. Instagram@m_vv_y | [NugpYzrjT2A](https://youtube.com/shorts/NugpYzrjT2A) | 0:13 (12.7s) | 공개 | — | @m_vv_y `DhjGR0WyaHj` |
 
 > 저작권: 4편 모두 업로드 창 **"검사가 완료되었습니다. 발견된 문제가 없습니다."** 확인 후 공개 게시 · Shorts 목록 `알림` 열 4편 모두 `—` · 각 편 `소유권 주장` 탭 **"동영상에서 소유권 주장이 발견되지 않았습니다 / 동영상에서 저작권 보호 콘텐츠가 발견되지 않았습니다."** 확인(09:12~09:13 KST). 소유권 주장으로 보류·비공개 전환한 편 없음. BGM 교체 없음(원본 오디오).
